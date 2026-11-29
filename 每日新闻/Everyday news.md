@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-11-29
+
+### 艺术圈新闻
+1. **2026年威尼斯双年展"访客狮"（Visitor's Lions）结果公布：Nick Cave与印度国家馆获奖** - 自今年4月评审团集体辞职、主办方改用观众投票评奖以来，首届"访客狮"结果11月25日公布，Nick Cave与印度馆成为最终赢家。[ARTnews](https://www.artnews.com/art-news/news/nick-cave-indian-pavilion-honored-venice-biennale-awards-1234807652/)
+2. **洛杉矶画廊The Landing宣布停业关闭，同期佳士得纽约"21世纪艺术"晚拍成交1.459亿美元、低于预估** - 11月19日的市场新闻显示中小型画廊持续承压，而头部拍卖行当代板块表现亦不及预期。[ARTnews](https://www.artnews.com/art-news/news/the-landing-la-gallery-closes-morning-links-1234806998/)
+3. **瑞典斯德哥尔摩Bukowskis拍卖行：希尔玛·阿夫·克林特（Hilma af Klint）画作以1270万美元成交** - 11月23日报道，这一成交价刷新了市场对这位先驱抽象画家作品的关注度。[ARTnews](https://www.artnews.com/art-news/news/controversial-venice-biennale-closes-morning-links-1234807296/)
+4. **上海Fotografiska摄影博物馆刘树伟个展「Spiral Echoes」11月10日开幕，展至12月6日** - 展览源自艺术家为路易威登拍摄的《Fashion Eye Shanghai》项目，以摄影、影像装置与材料实验探讨身体、记忆与个人感知的关系。[SmartShanghai](https://www.smartshanghai.com/event/liu-shuwei-spiral-echoes)
+5. **Hyperallergic刊发对Taryn Simon古根海姆个展《Father Country I Do Love You》的新评论文章「No One Is Accountable in Taryn Simon's Detective Story」** - 评论者提出，展览真正指向的不是个体作恶，而是纯粹系统性的不公。[Hyperallergic](https://hyperallergic.com/no-one-is-accountable-in-taryn-simons-detective-story/)
+
+### Project One 灵感
+1. **Taryn Simon新评论的"系统性无责"论点** - 评论指出《Father Country I Do Love You》的核心论点是不公纯属系统性产物，而非个体之恶；这与Project One中"证据的构造性"张力呼应——废墟或许同样是系统性力量长期沉积的产物，而非某一次事件的单纯遗迹。[Hyperallergic](https://hyperallergic.com/no-one-is-accountable-in-taryn-simons-detective-story/)
+2. **威尼斯双年展"访客狮"：评审缺席后由观众填补的空位** - 评审团集体辞职留下的制度性空缺，最终由观众投票填补——这是一种"缺席者的痕迹"的制度版本：本该在场做判断的专业声音缺席后，谁来填补那个空位，本身构成一则值得记录的事件。[ARTnews](https://www.artnews.com/art-news/news/nick-cave-indian-pavilion-honored-venice-biennale-awards-1234807652/)
+3. **刘树伟《Spiral Echoes》的材料实验手法** - 用摄影、影像装置与实物材料并置处理身体与记忆的关系，虽非直接的工业废墟题材，但其"记录与重构"的物理呈现方式，可为Project One在展陈层面提供参考。[SmartShanghai](https://www.smartshanghai.com/event/liu-shuwei-spiral-echoes)
+
 ## 2026-11-28
 
 ### 艺术圈新闻
