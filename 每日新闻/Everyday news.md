@@ -11,6 +11,17 @@ tags:
 
 ---
 
+## 2026-11-30
+
+### 艺术圈新闻
+1. **Art Basel Miami Beach 2026 揭开迈阿密艺术周序幕，11月30日至12月6日举行，展会本身为12月4日至6日，VIP预展12月2日至3日** - 本届采用重新规划的单层展厅布局，总面积较往年缩减约12%，原本集中展示的头部画廊被分散至展厅各处；272家画廊参展，逾30家为首次参展，数字艺术板块Zero 10以21家参展商创历史最大规模。[Art Basel](https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026)
+2. **纽约11月晚拍周收官：康定斯基、草间弥生、莫迪里阿尼三箭齐发** - 佳士得「20世纪晚拍」总成交5.21亿美元、售出率88%，康定斯基《Betonte Ecken》(1922-23)以7400万美元创艺术家个人拍卖纪录；苏富比「Now and Contemporary」晚拍总成交约2.687亿美元（含佣金），草间弥生《No. 3 P.B.》(1960)为场内第五高价拍品；富艺斯现当代晚拍由莫迪里阿尼《Tête》以4460万美元领衔，总成交1.044亿美元，较去年同期增长55%。[The Art Newspaper · 佳士得](https://theartnewspaper.com/2026/11/18/kandinsky-record-and-a-trove-consigned-by-jeff-koons-buoy-christies-solid-20th-century-evening-sale-in-new-york) · [The Art Newspaper · 苏富比](https://theartnewspaper.com/2026/11/16/yayoi-kusama-sets-15m-auction-record-as-sothebys-opens-new-york-mega-sales) · [The Art Newspaper · 富艺斯](https://theartnewspaper.com/2026/11/18/modigliani-heads-phillipss-new-york-evening-sale-at-446m)
+3. **豪瑟沃斯11月同期开幕两场个展：曾梵志十年来首次纽约个展，Emma Kunz萨默塞特空间个展** - 曾梵志个展11月5日于纽约22街空间开幕（展至2027年1月16日），呈现全新雕塑与描绘想象天体景观的系列新作；瑞士灵视艺术家Emma Kunz个展11月7日于萨默塞特空间开幕（展至2027年4月4日），与Emma Kunz基金会合作呈现。[Ocula · 曾梵志](https://ocula.com/art-galleries/hauser-wirth/exhibitions/zeng-fanzhi-(1)/) · [Hauser & Wirth Somerset · Emma Kunz](https://www.hauserwirth.com/locations/10068-hauser-wirth-somerset)
+
+### Project One 灵感
+1. **Chris Corson-Scott《The Afterglow of Industry》摄影书（Daylight Books，2025年）：十年间穿越新西兰拍摄的工业与后工业景观** - 收录79张照片，取材自新西兰南岛西海岸与奥塔哥的冻肉加工厂、争议性矿区、19世纪华工矿工居所等遗址，以土地本身承载的开采史与争议性记忆为核心。与Project One的接口：为"美国铁锈带"之外提供一个非英语世界的比较参照——Corson-Scott把工业衰败放回殖民与移民劳工史的脉络中处理，可为Gary Works系列思考"谁的废墟、谁的历史"提供方法论借鉴。[Daylight Books](https://daylightbooks.org/blogs/stories/chris-corson-scott-the-afterglow-of-industry)
+2. **Gregory Halpern《King, Queen, Knave》摄影书（MACK，2024年）：在家乡布法罗（纽约州，铁锈带城市）拍摄近二十年的影像合集，配套展览11月30日在伦敦Huxley-Parlour画廊闭幕** - 以扑克牌意象与游戏为线索，画面基调受布法罗阴冷冬季影响而偏灰暗，评论形容其在梦境与记忆之间游移不定。与Project One的接口：与Curran Hatleberg的公路漫游、Halpern此前关于布法罗的"抒情纪实"互为补充——长达二十年的驻留式拍摄提供了一种与Gary Works短期考察不同的时间尺度参照，提示"地方感"可以如何通过反复回访而非一次性记录来累积。[Magnum Photos](https://www.magnumphotos.com/arts-culture/king-queen-knave-by-gregory-halpern/)
+
 ## 2026-11-29
 
 ### 艺术圈新闻
