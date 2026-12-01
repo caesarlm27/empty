@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-01
+
+### 艺术圈新闻
+1. **Nadav Kander个展「The Edge of Things」在阿姆斯特丹FOAM摄影博物馆展出，由David Campany客座策展** - 展览横跨风景、肖像、静物与影像，收录长江、泰晤士河与切尔诺贝利等"充满张力之地"的拍摄，9月18日开幕，展期持续至2027年初；策展人正是曾策划「A Handful of Dust」的David Campany。[FOAM](https://www.foam.org/press/nadav-kander-the-edge-of-things)
+2. **Doug Aitken个展「HOWL」11月13日于纽约303 Gallery开幕，展至12月19日** - 以一座经济命脉系于石油开采、前途未知的沙漠小镇为核心，由碎片化影像装置与一台伫立在人工生态系统旁的制冰机构成。[designboom](https://www.designboom.com/art/doug-aitken-utopia-oil-fields-industrial-waste-decay-howl-303-gallery-new-york-interview/)
+3. **迈阿密艺术周今日（12月1日）正式启幕：Art Miami与Untitled Art率先举行VIP预展，领先于12月4-6日举行的Art Basel Miami Beach** - Art Miami今年回归市中心One Herald Plaza滨水场地，白金VIP预展上午11点开始，随后对多个卫星艺博会VIP及媒体开放。[Art Miami](https://www.artmiami.com/vip-info)
+4. **2026连州国际摄影年展12月3日于广东清远开幕，展出超4000件作品** - 展览空间包括连州摄影博物馆与旧粮仓等工业/仓储类建筑。[南方都市报](https://m.mp.oeeee.com/a/BAAFRD0000202611121702034.html)
+
+### Project One 灵感
+1. **1Y Architects「回声的废墟」株洲清水塘1956工业遗址户外声音博物馆（2026年2月完工）** - 建筑师从场地上一块块捡回厂区拆除后留下的砖、瓦与混凝土碎块，砌成镂空石笼墙，每一块碎片对应一座已经消失的建筑；设有聆听点与录音点，让访者的记忆与碎片本身的物理存在叠合。与canvas中"记录与重构"的张力高度吻合——不是复原废墟，而是让废墟的物质本身成为声音的容器。[designboom](https://www.designboom.com/architecture/1y-architects-museum-industrial-history-reclaimed-materials-sound-echo-ruins-china/)
+2. **David Campany策展方法论的延续：从「A Handful of Dust」到Nadav Kander「The Edge of Things」** - Campany把"图像之间如何相互共鸣"的策展语言，从一个尘埃主题群展，延伸到对单一摄影师跨越三十年创作的回顾性梳理（长江、泰晤士河、切尔诺贝利）。对Project One的启发：废墟/污染地点之间的共鸣，可以不靠统一的地理或时间线索，而靠策展时图像彼此的"视线关系"来建立。[FOAM](https://www.foam.org/press/nadav-kander-the-edge-of-things)
+3. **Doug Aitken「HOWL」的沙漠石油小镇：一种"正在崩塌但尚未终结"的废墟时间态** - 不同于已经停摆的铁锈带废墟，这座小镇的经济命脉仍系于石油开采，却已显露出衰竭的迹象；制冰机与活体仙人掌生态系统并置，象征脆弱的人造系统如何在资源耗尽前夜维持运转。为Project One提供了废墟叙事谱系中尚未被充分覆盖的一环——"预判性废墟"而非"事后记录"。[designboom](https://www.designboom.com/art/doug-aitken-utopia-oil-fields-industrial-waste-decay-howl-303-gallery-new-york-interview/)
+
 ## 2026-11-30
 
 ### 艺术圈新闻
