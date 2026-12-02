@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-02
+
+### 艺术圈新闻
+1. **美国钢铁Gary Works获批31亿美元投资对应的经济发展协议：25年2.47亿美元地税换取钢厂承诺留在原地**：Gary市重建委员会11月中旬批准与美国钢铁（Nippon Steel旗下）的经济发展协议草案，协议将释放约9900万美元此前因2019-2022年7.5亿美元投资而发行的债券负担，并追加约1870万美元企业直接出资，市方居民税率不变。[news.metal.com](https://news.metal.com/newscontent/6UA3RNLGWMU5TZCOFNOGAM7WUFLOVWHCGS2M56Q-us-steels-31b-gary-works-investment-expected-to-bring-247m-in-property-tax-revenue-under-proposed-agreement)
+2. **达明安·赫斯特与瑞士声音艺术家迪米特里·德·佩罗（Dimitri de Perrot）将于12月16日同期于上海浦东美术馆（MAP）开幕风格迥异的双个展**：两场个展同日启幕，是浦东美术馆年底的核心展览项目，具体展题与展区细节待官方公告确认。[上观号](https://www.shobserver.cn/sgh/detail?id=4092673)
+3. **群展「Listening to the Earth」于伦敦Drawing Room展出至12月13日**：由Hammad Nasar策划，联合Sheffield Museums与威尔士Mostyn巡展，David Alesworth、Emii Alrai、Tanoa Sasraku等艺术家以尘土、天然颜料、灰烬与石片等材料"聆听"大地，将绘画处理为一种前语言的注意力实践。[Drawing Room](https://drawingroom.org.uk/exhibition/listening-to-the-earth/)
+4. **「Animal Model: 200 Years of Photography」12月4日于洛桑Photo Élysée开幕，展至2027年4月**：展览集结约220位摄影师逾500件作品，梳理两百年摄影史中人类观看动物方式的演变，此前已在2026年阿尔勒摄影节展出。[Photo Élysée](https://elysee.ch/en/exhibitions/animal-model/)
+
+### Project One 灵感
+1. **Gary Works税收协议：废墟的"复苏"被折算成一份具体的数字协议，而非情感叙事**：这份协议把"厂区留下来"的承诺明码标价为25年2.47亿美元地税与9900万美元债务减免，证明铁锈带此刻并非单向滑向终局，而是资本与地方政府持续谈判、持续重新定价的复合状态——与canvas中此前整理的IDEM许可文件、Cleveland-Cliffs劳资协议构成同一类"官方平行档案"。与Project One的接口：可以在文字阐述中明确标注拍摄发生时厂区正处于哪一轮谈判周期，让画面中的"废墟"随时可能被下一份协议重新定义这一事实变得可见。[news.metal.com](https://news.metal.com/newscontent/6UA3RNLGWMU5TZCOFNOGAM7WUFLOVWHCGS2M56Q-us-steels-31b-gary-works-investment-expected-to-bring-247m-in-property-tax-revenue-under-proposed-agreement)
+2. **「Listening to the Earth」：把尘土、灰烬、石片直接当作创作媒介，而不只是被拍摄的对象**：参展艺术家用从地表采集的材料本身作画，让"记录"的行为与被记录的物质之间不再有媒介边界，呼应A Handful of Dust"尘埃永远会回来"与Anna Tsing"contamination"理论。与Project One的接口：提示Gary Works可以尝试把厂区的锈蚀粉尘、炉渣直接用作显影或拓印的物质媒介，而非仅用相机单向观看这些材料。[Drawing Room](https://drawingroom.org.uk/exhibition/listening-to-the-earth/)
+3. **「Animal Model」的两百年策展视野：用单一主题贯穿摄影媒介的整段历史，而非聚焦某个时代切片**：展览不以某次事件或某个摄影师为单位，而是让"动物如何被摄影观看"这一问题贯穿两百年技术与观念变迁。与Project One的接口：提示Gary系列的最终阐述，或可尝试把"Gary Works"放入"美国工业摄影两百年"的谱系中定位——从早期工业勘测摄影、Becher式类型学，到当下的铁锈带记录，让单一厂区的个案获得媒介史纵深。[Photo Élysée](https://elysee.ch/en/exhibitions/animal-model/)
+
 ## 2026-12-01
 
 ### 艺术圈新闻
