@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-03
+
+### 艺术圈新闻
+1. **街头艺术家Shepard Fairey获颁Art Miami 2026「终身远见奖」（Lifetime Visionary Award），并为Aqua Art Miami 20周年创作大型外墙壁画**：这是Art Miami设立该奖以来第三位获奖者，表彰其在当代艺术、文化与社会议题上的持续影响；他还将在Aqua Hotel外墙创作大型壁画，并于12月3日在私人晚宴上接受致敬。[MyModernMet](https://mymodernmet.com/shepard-fairey-art-miami-lifetime-visionary-award/) · [Miami Living Magazine](https://www.miamilivingmagazine.com/post/art-miami-unveils-2026-exhibitor-lineup-and-honors-shepard-fairey)
+2. **香港M+「林天苗与王功新：这里与那里」12月4日开幕，展至2027年5月9日**：这是林天苗2002年受上海双年展委任创作的多媒体装置《这里？那里？》在香港的首次呈现，由林天苗的雕塑裙装与王功新的声音景观、六频影像组成，取材自清代《聊斋志异》，探讨中国城市剧变中建筑与居住者的关系。[M+](https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/) · [Ocula](https://ocula.com/institutions/m-plus-hong-kong/exhibitions/lin-tianmiao-and-wang-gongxin-here-and-there/)
+3. **克利夫兰美术馆Transformer Station评审制地方艺术展「Lake Effect: Artists from Cleveland Now」将于12月6日闭展**：这是克利夫兰美术馆建馆110周年推出的评审制区域艺术展，呈现大克利夫兰地区当代艺术家的多元实践，评论界对其"助力本地艺术"还是"艺术隔离"存在争议。[Cleveland Museum of Art](https://www.clevelandart.org/exhibitions/lake-effect) · [CAN Journal](https://canjournal.org/lake-effect-a-boost-for-local-art-or-artistic-apartheid/)
+4. **苏富比首场阿布扎比精品艺术拍卖「Breaking Ground」将于12月10日举槌，公众预展12月4日起于萨迪亚特岛开放**：这是阿布扎比收藏家周第二届的核心拍卖，汇集莫奈、沃霍尔与阿联酋先驱艺术家Najat Makki等作品，恰逢古根海姆阿布扎比12月11日开馆前夕。[The National](https://www.thenationalnews.com/arts-culture/art-design/2026/10/26/monet-warhol-and-pioneering-emiratis-to-feature-in-sothebys-first-abu-dhabi-fine-art-auction/) · [Sotheby's](https://www.sothebys.com/en/series/abu-dhabi-collectors-week)
+
+### Project One 灵感
+1. **林天苗与王功新《这里？那里？》：用声景与影像装置追问"被宣告剧变的建筑空间可以如何被居住、被记忆"** - 这件取材自《聊斋志异》的二十余年前旧作，此次在M+首展，核心命题是快速城市化中建筑与居住者之间持续错位的关系。与Project One的接口：呼应canvas"记录与重构"与"缺席者的痕迹"节点——Gary Works厂区的"这里"（物理遗址）与工人记忆中的"那里"（已消逝的日常生活）之间的错位，或许也可以用声音与影像的并置而非单一摄影视角来呈现。[M+](https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/)
+2. **「Lake Effect」的争议核心："评审制地方艺术展"究竟是赋权本地创作者，还是把"地方性"本身变成一种被机构筛选、分类的标签** - 评论界对这场克利夫兰本地艺术展提出"艺术隔离"的尖锐质疑：当"本地"成为策展标签，被收入其中的艺术家是被看见，还是被重新隔离进一个次等展览轨道。与Project One的接口：延续此前Chris Corson-Scott、Mikael Lundström讨论中"谁的废墟、谁的历史"的张力——Gary Works系列若由外来摄影师完成，也需警惕作品本身是否在无意间把"铁锈带"降格为一种供外部观看的地方性标签，而非平等的历史主体。[CAN Journal](https://canjournal.org/lake-effect-a-boost-for-local-art-or-artistic-apartheid/)
+3. **苏富比「Breaking Ground」与古根海姆阿布扎比几乎同期开幕：资本在沙漠新城拔地而起兴建文化机构，与铁锈带持续撤离、谈判中的Gary Works形成地理镜像** - 同一时刻，阿布扎比正以石油资本支撑全新的美术馆与拍卖体系拔地而起，而Gary Works仍在25年地税协议与债务减免的谈判周期中艰难维系。与Project One的接口：为"美国铁锈带"母题提供一个全球资本流动的对照坐标——废墟与崛起并非孤立事件，而是同一套全球资本逻辑在不同地理坐标上呈现出的两极状态，提示Project One的文字阐述可以将Gary的衰落明确置入这种全球同步对照的视野中。[The National](https://www.thenationalnews.com/arts-culture/art-design/2026/10/26/monet-warhol-and-pioneering-emiratis-to-feature-in-sothebys-first-abu-dhabi-fine-art-auction/)
+
 ## 2026-12-02
 
 ### 艺术圈新闻
