@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-04
+
+### 艺术圈新闻
+1. **哈勒姆画室美术馆（Studio Museum in Harlem）馆长Thelma Golden宣布将卸任，结束其21年任期**：11月25日官方公告，Golden自2005年接任以来主导了3.22亿美元的扩建募款与美术馆重新开馆，她将在后继者到位后于2027年底前正式离任。[The Art Newspaper](https://www.theartnewspaper.com/2026/11/25/studio-museum-harlem-director-thelma-golden-to-step-down) · [Hyperallergic](https://hyperallergic.com/thelma-golden-stepping-down-as-studio-museum-director-after-21-years/)
+2. **Aaron Douglas 1931年作品《哈丽特·塔布曼》在苏富比以约1448万美元创其个人拍卖纪录，是原估价的四倍以上**：拍品由北卡罗来纳州历史悠久的黑人女子学院Bennett College出售，所得将用于资助其"妇女健康倡议"项目，有校友曾公开反对出售这件校藏作品。[thegrio](https://thegrio.com/2026/11/20/aaron-douglas-harriet-tubman-painting-auction-record/) · [My Modern Met](https://mymodernmet.com/aaron-douglas-harriet-tubman-sothebys-auction/)
+3. **艺术团体MSCHF在2026迈阿密设计展（Design Miami，12月1日至6日）推出「On Wheels」系列：为最廉价的塑料"大板凳"（monobloc chair）装上转向脚轮**：与Basic Space合作呈现Wheel Chair、Wheel Stool、Wheel Table三件套，每款限量100件，延续其一贯"篡改日常现成物"的创作方法。[designboom](https://www.designboom.com/?p=1218904) · [Dezeen](https://www.dezeen.com/?p=2390426)
+4. **柏林摄影博物馆（Museum für Fotografie）新展「Echt Foto! 摄影：纸张与像素之间」12月4日正式对公众开放（12月3日举行开幕酒会），展至2027年4月18日**：展览取材自柏林国家博物馆艺术图书馆的摄影收藏，围绕"一张照片何以被判定为'真实'、它又由什么构成"这一核心问题展开。[Staatliche Museen zu Berlin](https://www.smb.museum/en/museums-institutions/museum-fuer-fotografie/exhibitions/detail/echt-foto/)
+5. **孟菲斯艺术博物馆（原孟菲斯布鲁克斯美术馆）Herzog & de Meuron设计的密西西比河畔新馆12月6日正式开放，开馆大展聚焦黑人摄影工作室Hooks Brothers Studio（1907-1984）**：展出逾150件作品，取自Rodney与Andrea Herenton捐赠的逾7.5万张影像档案，呈现这家美国南方最重要的黑人自营摄影工作室之一如何记录当地黑人生活的日常与尊严。[Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/this-photography-studio-hooks-brothers-captured-the-beauty-of-black-life-in-the-south-soon-its-archive-once-hidden-away-will-have-a-new-museum-home-180988982/) · [Airmail](https://airmail.news/arts-intel/events/making-beauty-hooks-brothers-studio-1907-1984)
+
+### Project One 灵感
+1. **「Echt Foto! 摄影：纸张与像素之间」把"照片何以为真"直接作为策展的核心问题，而非预设的前提** - 展览没有把摄影的证据性当作不言自明的出发点，而是追问究竟是什么（材质、工艺、流通方式）让一张影像被判定为"真实"。与Project One的接口：直接呼应canvas中引用巴特"那个东西真的在那里存在过"与Taryn Simon《The Innocents》对摄影证据性的质疑——Gary Works的厂区影像在数码时代同样面临"纸张/像素"的媒介身份追问，拍摄与后期处理方式本身也可以成为作品明确讨论的一部分，而非隐藏在"记录"的表面之下。[Staatliche Museen zu Berlin](https://www.smb.museum/en/museums-institutions/museum-fuer-fotografie/exhibitions/detail/echt-foto/)
+2. **Hooks Brothers Studio的7.5万张底片档案"曾经近乎被遗忘，如今才找到新的博物馆归宿"** - 这批记录美国南方黑人生活近八十年的影像档案，长期不为公众所知，直到此次捐赠促成孟菲斯新馆将其作为开馆大展重新带回公众视野。与Project One的接口：呼应canvas"缺席者的痕迹"节点——档案本身的"沉睡与重现"过程，提示Project One除了拍摄厂区现状，也可以主动寻找、追溯Gary Works工人家庭中可能同样"近乎被遗忘"的私人影像档案，让厂区的废墟叙事与真实曾在场者的个人记录彼此印证。[Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/this-photography-studio-hooks-brothers-captured-the-beauty-of-black-life-in-the-south-soon-its-archive-once-hidden-away-will-have-a-new-museum-home-180988982/)
+3. **MSCHF「On Wheels」：只给最平庸、最廉价的塑料大板凳加一组脚轮，就让一件被所有人忽视的现成物重新变得可疑** - 没有重新设计板凳本身，只改动一个微小的功能部件（固定→可移动），就彻底改变了这件日常物的身份与叙事可能性。与Project One的接口：与canvas中John Divola在Zuma系列"介入与矛盾"的逻辑同构——提示拍摄Gary Works时，也可以寻找厂区内本就存在、只需极小幅度"挪动/重新摆放"即可改变其意义的现成物件（废弃工卡柜、停产的传送带滚轮），用最小的介入制造画面内部的矛盾感，而非依赖大规模的场景搭建。[designboom](https://www.designboom.com/?p=1218904)
+
 ## 2026-12-03
 
 ### 艺术圈新闻
