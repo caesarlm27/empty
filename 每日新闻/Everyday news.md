@@ -11,6 +11,16 @@ tags:
 
 ---
 
+## 2026-12-05
+
+### 艺术圈新闻
+1. **迈阿密当代艺术学院（ICA Miami）与卡地亚当代艺术基金会联合呈现委内瑞拉Yanomami艺术家Sheroanawe Hakihiiwe的北美首个美术馆级个展**：11月19日开幕，展至2027年3月28日，呈现其横跨三十年的手工纸绘画、新作壁画与场域特定装置，是艺术家首次在美国举办的机构个展，适逢迈阿密艺术周（Art Basel Miami Beach，12月4-6日）期间推出。[My Modern Met](https://mymodernmet.com/sheroanawe-hakihiiwe-ica-miami/) · [Miami Living Magazine](https://www.miamilivingmagazine.com/post/ica-miami-fondation-cartier-present-venezuelan-artist-sheroanawe-hakihiiwe)
+
+### Project One 灵感
+本轮未找到同时满足"与历史黑名单不重复"与"链接为真实搜索结果"两项要求、且与废墟/尘埃/缺席/铁锈带主题直接相关的新素材——过去一年的黑名单已高密度覆盖了本周可检索到的几乎全部相关报道（Art Basel Miami Beach、Gary Works高炉/EPA动态、各摄影奖项与新书等均已收录）。按"宁可少写也不要凑数或重复"原则，本节暂空。
+
+---
+
 ## 2026-12-04
 
 ### 艺术圈新闻
