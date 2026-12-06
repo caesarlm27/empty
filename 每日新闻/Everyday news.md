@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-06
+
+### 艺术圈新闻
+1. **World Press Photo公布2027赛季新规：新增「自然」与「体育」两项大奖，征稿12月1日正式开启至2027年1月13日**：两奖不设独立投稿类别，而是由评委从常规Singles与Stories投稿中评选产生，官方称此举是回应观众与行业多年反馈，弥补2022年区域赛制改革后自然与体育题材获奖作品减少的空白。[PetaPixel](https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/) · [CameraJabber](https://camerajabber.com/photography-news/world-press-photo-adds-new-nature-and-sports-awards-for-2027-contest/)
+2. **史密森尼非裔美国人历史与文化博物馆任命Shanita Brackett为新任馆长，12月3日官方公布**：Brackett此前已代理馆长职务近两年，12月14日正式接任，是该馆十年历史上首位女性正式馆长；任命恰逢该机构因特朗普政府施压而处于舆论聚光灯下的敏感时刻。[thegrio](https://thegrio.com/2026/12/03/shanita-brackett-smithsoniann-national-museum-african-american-history-culture/) · [OPB](https://www.opb.org/article/2026/12/03/shanita-brackett-is-new-african-american-museum-director/)
+3. **迈阿密艺术周：南佛罗里达本地画廊在Art Basel Miami Beach斩获可观销售，12月3日报道**：The Art Newspaper指南区域画廊借主场之利在本届博览会上取得显著成交，为迈阿密艺术周（12月1-6日）增添本地叙事。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach)
+4. **新艺博会InScope于迈阿密艺术周首次亮相（12月1-6日），前身为Scope Art Show，更名重整后以沙滩选址与四座展亭呈现逾70家画廊**：策展方强调其"并非新人入局"，而是在原有基础上扩展讲座、表演与健康活动，试图以全新身份重新定义自身在迈阿密艺博生态中的位置。[Hypebeast](https://hypebeast.com/2026/9/inscope-art-fair-miami-beach-2026-debut-announcement)
+5. **Design Miami 2026以「Unveiling（揭幕）」为策展主题，12月2日图片报道聚焦海洋生物造型、信箱与音乐家具等设计亮点**：逾75家国际画廊参展，策展总监Charlene Prempeh将主题阐释为"一处发现之地"。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/02/design-miami-in-pictures-marine-life-mailboxes-and-musical-furniture)
+
+### Project One 灵感
+1. **Smithsonian非裔历史博物馆新馆长任命恰逢机构因政治压力而处于聚光灯下：谁被允许讲述历史，本身也是一种"缺席者的痕迹"** - Brackett的任命公告没有回避"机构正受审视"这一背景，直接把人事变动与政治施压并置报道。与Project One的接口：呼应canvas"缺席者的痕迹"与此前反复讨论的"谁有权决定一段历史的痕迹属于哪里"（加纳文物归还、哥伦比亚记忆博物馆等案例）——Gary Works的历史讲述权同样悬置于地方政府、企业与工人社群之间，纪念馆式机构的人事变动提醒我们：废墟叙事的"官方版本"随时可能因权力更迭而被重新书写，Project One的文字阐述或可明确标注自己站在哪一方讲述立场上。[thegrio](https://thegrio.com/2026/12/03/shanita-brackett-smithsoniann-national-museum-african-american-history-culture/)
+2. **InScope：一个艺博会卸下旧名字（Scope）、换上新名字重新出场，却宣称自己"并非新人"** - 主办方刻意强调延续性与断裂并存：场地、团队部分延续，但名字、身份与叙事全部翻新。与Project One的接口：这为Gary Works税收协议、厂区复苏叙事提供一个平行参照——铁锈带的"复兴"项目常常也依赖类似的重新命名策略（"锈带"变"创新带"、旧厂区变"工业遗产园区"），提示Project One在处理Gary Works可能出现的再开发/再包装动态时，可以主动追问：换了名字之后，哪些物理与历史痕迹被保留，哪些被悄悄抹除。[Hypebeast](https://hypebeast.com/2026/9/inscope-art-fair-miami-beach-2026-debut-announcement)
+
 ## 2026-12-05
 
 ### 艺术圈新闻
