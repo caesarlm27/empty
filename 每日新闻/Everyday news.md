@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-07
+
+### 艺术圈新闻
+1. **「Metaxy：在毁灭与重建之间」展览12月6日于柏林艺术学院（Akademie der Künste）闭幕**：展览以该学院战后重建的汉萨维特尔（Hansaviertel）展馆建筑为起点，联合ARCH+探讨社会在失去与新生之间悬而未决的中间状态，参与视角来自阿富汗、波黑、叙利亚、乌克兰等十余个曾经历毁灭与重建的地区，是2026年柏林艺术周的重点项目。[Akademie der Künste](https://adk.de/en/programme/event-calendar/2026/09/metaxy-between-destruction-and-reconstruction) · [visitBerlin](https://www.visitberlin.de/en/event/metaxy-between-destruction-and-reconstruction)
+2. **Sarah Suzuki被任命为芝加哥当代艺术博物馆（MCA Chicago）新任馆长，12月3日官方公布**：Suzuki现任MoMA副馆长，此次任命是近期北美多家重要机构换帅潮的最新一例。[The Art Newspaper](https://theartnewspaper.com/2026/12/03/mca-chicago-sarah-suzuki-next-leader)
+3. **Alex Da Corte最新个展「The Party」将于12月11日在布法罗AKG艺术博物馆开幕，展至2027年5月3日**：这是Ocula评选的"12月不容错过的十大展览"之一，为艺术家近年来规模最大的美术馆级个展之一。[Ocula](https://ocula.com/magazine/spotlight/10-exhibitions-not-to-miss-in-december-2026/)
+4. **Brian Jungen获选代表加拿大参展2028年第62届威尼斯双年展，12月2日由加拿大国家美术馆公布**：Jungen的创作长期关注消费主义与殖民历史的交织，展览将于2028年4月至11月在威尼斯花园展区加拿大馆举行。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/02/first-nations-artist-brian-jungen-represent-canada-venice-biennale-2028)
+5. **摄影师Siri Kaur个展「Sistermoon」12月3日于匹兹堡Silver Eye摄影中心开幕，展至2027年2月6日**：展览首次完整呈现这部耗时三十年、围绕艺术家家庭成员（尤以其妹妹Simran为核心）拍摄的系列，画面交织亲密家庭肖像与自然界的"魔幻视像"。[All About Photo](https://www.all-about-photo.com/photography-exhibition/4632/siri-kaur-sistermoon)
+
+### Project One 灵感
+1. **「Metaxy」概念——拒绝把"毁灭之后"简化为单一叙事，而是让"之间"本身成为可居住的状态**：展览以柏林艺术学院自身这座战后重建建筑为出发点，追问社会如何在"尚未被原谅的过去"与"尚未成形的未来"之间持续生活，而不急于用修复或遗忆将其中一端抹去。与Project One的接口：这正是"记录与重构之间的张力"节点最直接的当代参照——Gary Works的叙述或许也不必在"哀悼废墟"与"歌颂再生"之间二选一，而可以借用"Metaxy"式的悬置姿态，让文字与影像都停留在尚未被归档、尚未被赋予最终意义的中间地带。[Akademie der Künste](https://adk.de/en/programme/event-calendar/2026/09/metaxy-between-destruction-and-reconstruction)
+2. **Tanya Marcuse「Woven | Deer: An Ecological Tapestry」：十余年追踪生长与腐败如何在同一块地景中共生**：展览以大型编织摄影与影片呈现鹿、植被与腐殖质之间持续循环的"生态织锦"，拒绝把衰败处理成终点，而是处理成另一种生命形式的起点。与Project One的接口：直接呼应Artist Research中Tereza Zelenkova引述的Anna Tsing式"contamination"思路——"没有未被污染的过去可以回去"；Gary Works在呈现钢厂锈蚀与野生植被重新占据厂区的画面时，可参照Marcuse把"侵蚀"本身处理为一种编织式、持续生成的视觉语言，而非单纯的终结证据。[MyModernMet](https://mymodernmet.com/tanya-marcuse-woven-deer-ecological-tapestry/)
+
 ## 2026-12-06
 
 ### 艺术圈新闻
