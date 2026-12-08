@@ -11,6 +11,17 @@ tags:
 
 ---
 
+## 2026-12-08
+
+### 艺术圈新闻
+1. **Magali Reus个展「Tenant」11月27日于维也纳艺术馆（Kunsthalle Wien）开幕，展至2027年5月2日**：这是她在奥地利的首个个展，由Michelle Cotton策展，汇集逾80件2014-2026年间创作的雕塑，回顾其近十二年创作，并以日常的排水管为结构起点委任三件2026年新作，追问建筑与基础设施如何规训身体与行为。[Kunsthalle Wien](https://kunsthallewien.at/en/exhibition/magali-reus) · [e-flux](https://www.e-flux.com/announcements/6785520/magali-reustenant)
+2. **Saskia Spender个展「Fossils from the Future」将于12月11日于Hauser & Wirth萨默塞特分馆开幕**：艾瑞尔·高尔基之孙女、以青铜马雕塑闻名的艺术家，此次展览标题把"未来"设定为化石的生成源头而非出土之处。[Hauser & Wirth](https://www.hauserwirth.com/events/category/openings/)
+3. **Max Ernst个展「Deep Time」将于12月12日于Hauser & Wirth圣莫里茨分馆开幕，展至2027年3月27日**：展览以恩斯特1935年与贾科梅蒂同游瑞士恩加丁山谷的经历为切入点，呈现超现实主义视野下的地质时间尺度。[Ocula](https://ocula.com/art-galleries/hauser-wirth/exhibitions/max-ernst-deep-time/) · [Airmail](https://airmail.news/arts-intel/events/max-ernst-deep-time)
+
+### Project One 灵感
+1. **Magali Reus「Tenant」：把本应隐形于墙体之内的排水管，放大为雕塑的结构主体** - Reus没有选择纪念性的建筑构件，而是选中最平庸、最不被看见的基础设施部件，将其尺度放大后独立呈现，让"管理身体与行为的隐形系统"本身变得可见、可被凝视。与Project One的接口：呼应canvas"缺席者的痕迹"节点——Gary Works厂区地下的排水、通风与管线系统同样是长期隐形却持续规训工人身体与动线的基础设施，若能找到这些管道的残段或平面图，或许比拍摄高炉本体更能揭示厂区权力结构曾如何具体地组织人的行动。[Kunsthalle Wien](https://kunsthallewien.at/en/exhibition/magali-reus)
+2. **Saskia Spender「来自未来的化石」：标题把"未来"而非"过去"设定为化石形成的时间源头** - 化石通常被理解为过去生命留下的证据，但这个标题倒转了时间箭头，暗示当下之物终将成为某个"未来"回望的化石。与Project One的接口：呼应canvas"记录与重构之间的张力"——铁锈带的高炉与厂房常被框定为"已完结的工业史遗迹"，但若借用Spender这一倒转视角，Gary Works的废墟同样可以被拍摄、书写为"尚未被某个未来发现的化石"，让系列的时间立场从单纯回溯悼亡转向对未来凝视的预先想象。[Hauser & Wirth](https://www.hauserwirth.com/events/category/openings/)
+
 ## 2026-12-07
 
 ### 艺术圈新闻
