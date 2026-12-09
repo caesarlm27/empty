@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-09
+
+### 艺术圈新闻
+1. **捷克摄影大师约瑟夫·寇德卡（Josef Koudelka）摄影集《Ruins》新版将于2026年12月出版**：由Hannibal Books推出，Irma Boom重新设计，收录寇德卡1991-2015年间横跨地中海沿岸二十余国拍摄的古代废墟，恰好呼应大都会艺术博物馆新展「Across Wine-Dark Seas: Art and Identity beyond Ancient Greece」（12月20日开幕，展出逾180件跨地中海希腊文明文物）。[ACC Art Books](https://www.accartbooks.com/us/book/josef-koudelka/) · [大都会博物馆新闻稿](https://www.metmuseum.org/press-releases/across-wine-dark-seas)
+2. **罗伯特·波利多里（Robert Polidori）新摄影集《Unknown Prophecies》（Steidl，2026年12月出版）**：拍摄那不勒斯一批被遗弃的教堂，聚焦宗教记忆如何通过碎片、物件与反复凝视的动作延续，而非通过复原建筑原貌。[Artbook.com](https://www.artbook.com/9783969994344.html)
+3. **挪威摄影师达格·阿尔文（Dag Alveng）个展「The Road / Veien til Dakotah」12月5日于纽约Deborah Bell Photographs画廊开幕，展至2027年1月30日**：展出其2023-2025年间沿芝加哥至蒙大拿一线、挪威移民建立的衰落小城拍摄的大画幅黑白风景，灵感部分来自小说《Giants in the Earth》，全部使用8x10英寸Deardorff座机与胶片拍摄。[ArtRabbit](https://www.artrabbit.com/events/dag-alveng-the-road-veien-til-dakotah)
+4. **Hyperallergic报道纽约"260 Madison"办公楼群展「Junkspace of Capitalism」（11月20日发布）**：逾50位艺术家（包括Anthony Discenza、Rachel Rossin等）在一栋1950年代中城办公楼的闲置楼层中，借用库哈斯"垂直废墟"（junkspace）概念，审视技术既是资本主义的病症也是其解药。[Hyperallergic](https://hyperallergic.com/in-a-midtown-office-artists-sift-through-the-junkspace-of-capitalism/)
+
+### Project One 灵感
+1. **寇德卡《Ruins》新版与Met新展的互文：废墟摄影经典如何被重新设计、重新策展** - 同一组1990年代拍摄的古代废墟影像，三十余年后被重新排版设计（Irma Boom）并嵌入一场关于"希腊之外"的考古叙事之中——"废墟"本身没有变，但承载它的策展框架不断更新。与Project One的接口：直接呼应canvas"记录与重构之间的张力"——Gary Works的影像档案同样可以被反复重新编辑、重新设计，让"同一片废墟"在不同的叙事框架里获得不同的意义。[ACC Art Books](https://www.accartbooks.com/us/book/josef-koudelka/)
+2. **波利多里《Unknown Prophecies》：那不勒斯被弃教堂里，记忆靠碎片与反复凝视延续，而非复原** - 波利多里没有尝试"修复"这些教堂曾经的面貌，而是逐帧记录它们此刻的物质状态——剥落的壁画、倾塌的屋顶、散落的圣物。与Project One的接口：这正是Project One反复强调的立场——不重建废墟原初的完整性，而是让"此刻的残缺"本身成为影像的主体，与Tereza Zelenkova笔记中"死亡带来新生"的腐朽美学形成呼应。[Artbook.com](https://www.artbook.com/9783969994344.html)
+3. **达格·阿尔文「The Road」：用8x10大画幅胶片记录美国腹地挪威移民小镇的衰落** - 阿尔文没有选择铁锈带的钢铁厂房，而是沿着一条更早的衰落路线——从芝加哥到蒙大拿，记录19世纪末挪威移民建立、如今逐渐空心化的平原小城，用《Giants in the Earth》式的文学想象框定影像。与Project One的接口：这提供了铁锈带叙事之外的另一个"美国衰落"地理样本，提示系列可以不止聚焦工业废墟，也可以追问"曾被许诺的土地"如何在更长的时间尺度上归于沉寂。[ArtRabbit](https://www.artrabbit.com/events/dag-alveng-the-road-veien-til-dakotah)
+
 ## 2026-12-08
 
 ### 艺术圈新闻
