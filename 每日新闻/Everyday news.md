@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-10
+
+### 艺术圈新闻
+1. **古根海姆阿布扎比（Guggenheim Abu Dhabi）将于12月11日正式开幕，历时逾20年建设**：由弗兰克·盖里设计，坐落于萨迪亚特文化区，与卢浮宫阿布扎比、扎耶德国家博物馆相邻；馆藏涵盖波洛克、罗斯科、沃霍尔、巴斯奇亚等西方艺术家，亦收藏阿拉伯世界、非洲与亚洲艺术，官方称此举意在"改写艺术史的典范叙事"。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/07/after-20-years-in-the-making-guggenheim-abu-dhabi-aims-to-change-art-historys-canon) · [Khaleej Times](https://www.khaleejtimes.com/uae/guggenheim-abu-dhabi-opening-date-december-11-2026-saadiyat-cultural-district)
+2. **新加坡美术馆（SAM）「Lost & Found: How We Remember」11月27日于Tanjong Pagar Distripark开幕，展至2027年4月18日**：作为SAM多年「Lost & Found」系列的收官章节，展览追问在当下世界里档案能保存什么、又能成为什么。[e-flux](https://www.e-flux.com/announcements/6788689/lost-found-how-we-remember) · [ArtRabbit](https://www.artrabbit.com/events/lost-found-how-we-remember)
+3. **布鲁克林非营利艺术机构Pioneer Works因12月3日为科技公司Palantir举办圣诞派对引发持续发酵的抗议**：三位驻留艺术家率先撤出作品，随后逾百位艺术家、校友与文化工作者联署公开信要求机构作出"实质与道德承诺"，机构已取消其年度出版与音乐集市Press Play第七届并公开致歉。[Hyperallergic](https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/) · [Hyperallergic](https://hyperallergic.com/100-artists-demand-action-from-pioneer-works-as-palantir-fallout-continues/)
+4. **第19届伊斯坦布尔双年展12月1日公布主题「Heart of the Storm: Trembling of Life, Practice of Freedom」，将于2027年9月18日至11月14日举行**：由刘鼎与卢迎华策展，这是两人今年4月获任命后首次揭晓双年展方向，聚焦不确定年代中生命的颤动与自由的实践。[Hürriyet Daily News](https://www.hurriyetdailynews.com/19th-istanbul-biennial-announces-title-conceptual-framework-230078) · [ArtReview](https://artreview.com/news-istanbul-biennial-announces-title-and-theme-for-2027/)
+5. **上海Fotografiska摄影艺术中心「再构香港：何藩与沙龙一代」正在展出，展至2027年2月21日**：聚焦20世纪50至60年代以何藩为代表的香港沙龙摄影传统，12月6日的静安区展讯专题予以报道推荐。[新浪财经](https://finance.sina.cn/2026-12-06/detail-inkcefiw7410965.d.html)
+
+### Project One 灵感
+1. **SAM「Lost & Found: How We Remember」以多年系列的"收官章节"收尾，而非一次性的总结性展览** - SAM没有把"档案能保存什么"这个问题压缩进单次呈现，而是让它横跨数个章节、数年时间逐步展开，每一章都是对同一问题的新追问而非终局答案。与Project One的接口：这为Project One自身的工作方法提供一个机构参照——Gary Works的档案化同样不必追求一次性的"完整呈现"，而可以是分阶段展开的、承认自己永远未完成的持续追问，就像canvas中"记录与重构之间的张力"从来没有一个最终解。[e-flux](https://www.e-flux.com/announcements/6788689/lost-found-how-we-remember)
+2. **伊斯坦布尔双年展「风暴之心：生命的颤动，自由的实践」：把不确定性本身处理为可居住的生命状态，而非需要被克服的危机** - 标题没有承诺"风暴之后"的平静，而是把"颤动"本身当作生命在动荡中持续展开的方式，自由被定义为一种在不稳定中仍可实践的行动，而非风暴结束后才兑现的奖赏。与Project One的接口：直接呼应Artist Research中Anna Tsing的contamination理论与Tereza Zelenkova"死亡带来新生"的腐朽美学——Gary Works的废墟叙事同样可以不再等待"复苏之后"才讲述生命，而是把高炉重砌、工人社群存续本身，当作一种在持续颤动中进行的、不被决定论叙事收编的自由实践。[Hürriyet Daily News](https://www.hurriyetdailynews.com/19th-istanbul-biennial-announces-title-conceptual-framework-230078)
+3. **Pioneer Works的Palantir派对争议：一个被认为"纯粹"的艺术场域，因资本与权力的直接进驻而被迫面对自己从未真正纯粹的事实** - 争议的核心不是单次派对本身，而是艺术机构长期依赖何种资金与何种空间租赁逻辑运作，派对只是让这一直存在的"污染"关系第一次变得可见、可被抗议。与Project One的接口：这正是"contamination"理论在当代艺术机构内部的直接案例——Gary Works所在的Gary市同样是一座被单一企业（U.S. Steel/Nippon Steel）的资本逻辑彻底渗透、规训了城市空间与社群生活的"公司城镇"，Pioneer Works事件提示Project One在处理企业与地方关系时，可以追问"谁被允许使用/定义这片空间"从来不是中立的技术问题，而是持续的权力协商。[Hyperallergic](https://hyperallergic.com/artists-withdraw-work-from-pioneer-works-in-protest-of-palantir-party/)
+
 ## 2026-12-09
 
 ### 艺术圈新闻
