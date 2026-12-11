@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-11
+
+### 艺术圈新闻
+1. **新加坡国家美术馆「Pop after Pop: Art around Us」12月11日开幕，展至2027年4月4日**：集结逾200件作品、100余位艺术家，是东南亚规模最大的波普艺术群展，也是该馆与纽约古根海姆基金会的首次合作，展品横跨沃霍尔、利希滕斯坦、克鲁格与东南亚艺术家（如Manit Sriwanichpoom、FX Harsono）。[Alvinology](https://alvinology.com/2026/12/08/national-gallery-singapore-unveils-major-pop-art-exhibition-featuring-over-200-works-by-more-than-100-artists/) · [littlebigreddot](https://littlebigreddot.com/pop-after-pop-art-around-us-national-gallery-singapore-11-december-2026/)
+2. **伦敦群展「The Ruin: Ten Artists on Memory, Surface and What Remains」12月17日至23日于180 Studios展出**：十位艺术家（含Charlie Boothright、Freya Jones、Christopher Lochmann等）探讨一张图像被部分改动或抹除之后，表面上还能"剩下"什么。[FAD Magazine](https://fadmagazine.com/2026/12/11/the-ruin-studio-jones-london/)
+3. **洛杉矶The Broad美术馆新建地面层免费展厅12月12日开幕，首展「On View」聚焦"人群"摄影**：为纪念摄影术发明200周年，集结馆藏中以体育赛事、演唱会、政治集会等真实与摆拍人群为主题的摄影作品，展至2027年4月4日。[Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-broads-expansion-doesnt-debut-until-2028but-you-can-get-a-small-taste-starting-this-december-111926)
+4. **Pioneer Works的Palantir派对争议后续：机构宣布将在2027年1月15日前出台正式的"企业场地租赁审核"新规**：此前因为工作人员直到活动当天搬运物资时才得知场地租给了Palantir，引发一名员工辞职及大规模联署抗议，机构此次回应试图把审批流程制度化。[aichief](https://aichief.com/news/brooklyn-art-space-apologizes-for-hosting-palantir-holiday-party-amidst-outcry/)
+
+### Project One 灵感
+1. **「The Ruin」：把"废墟"从一个被拍摄的对象，转移到图像自身被抹除、改写的过程本身** - 十位艺术家处理的不是物理空间的衰败，而是一张图像被局部覆盖、切割或擦除之后，表面依然可见的"剩余物"。与Project One的接口：这为"记录与重构之间的张力"提供了一个更极端的版本——如果巴特所说"那个东西真的在那里存在过"的证据性本身可以被图像操作直接侵蚀，Gary Works的档案照片同样可以被当作一种可以继续"做废墟"的材料，而不只是废墟的被动记录者。[FAD Magazine](https://fadmagazine.com/2026/12/11/the-ruin-studio-jones-london/)
+2. **The Broad「On View」：用摄影200年历史去收集"人群在场"的影像，恰好构成Project One的负片** - 这场展览选择的所有素材都指向同一件事——身体聚集、可见、被观看。与Project One的接口：Gary Works系列始终处理的是人离开之后的空间，如果把"On View"当作同一部摄影史的正面，Project One拍的就是它的底片——两者合在一起才是完整的叙事：一半是"人群如何被看见"，一半是"人群消失后空间如何被看见"，这个对照关系本身可以成为未来策展或编辑时的结构性参照。[Time Out Los Angeles](https://www.timeout.com/los-angeles/news/the-broads-expansion-doesnt-debut-until-2028but-you-can-get-a-small-taste-starting-this-december-111926)
+3. **Pioneer Works制定"企业租场审核新规"：谁被允许临时占用/定义一个艺术空间，第一次被写成了书面规则** - 争议之所以持续发酵，核心是机构此前从未就"谁能租用这个空间、用来做什么"设立透明标准，Palantir事件迫使这套长期隐性的权力协商第一次被制度化。与Project One的接口：这正好对照Gary市作为U.S. Steel/Nippon Steel"企业城镇"的历史——城市空间的使用权长期由单一企业的资本逻辑默认分配、从未经过公开协商，Pioneer Works现在要补的"新规"，恰恰是Gary历史上从来没有机会补上的那一道程序。[aichief](https://aichief.com/news/brooklyn-art-space-apologizes-for-hosting-palantir-holiday-party-amidst-outcry/)
+
 ## 2026-12-10
 
 ### 艺术圈新闻
