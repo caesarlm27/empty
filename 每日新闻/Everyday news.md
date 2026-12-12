@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-12
+
+### 艺术圈新闻
+1. **「Nostos·墟境」摄影展10月17日起于南京秦淮小西湖中国色植染博物馆展出，展至12月27日**：展览立足南京及周边工业遗存，沿"产业、空间、时代"三条线索，回顾蒸汽、电力到计算机的历次工业浪潮，并把视线转向人工智能带来的新变革，提出"二十年后，今天的一切是否也会被视为新的时代遗存"的追问；策划汪琼，策展张育枭，场馆本身选址染坊旧址，亦呼应纺织染色产业遗存。[凤凰网](https://i.ifeng.com/c/8xH1OElKUDi) · [新浪](https://news.sina.cn/sx/2026-10-12/detail-iniuyari7242849.d.html?vt=4)
+2. **Beverly Buchanan个展「Ruination and Regeneration」11月6日于纽约Andrew Edlin Gallery开幕，展至12月19日，同步推出DelMonico Books首部艺术家专题画册**：展览由Aurélie Bernard Wortsman策划，集结近五十年创作中约40件作品，含罕见早期绘画、乔治亚州民居灵感的浇筑混凝土雕塑及代表性"棚屋"系列；《纽约书评》刊发长评"Sited on the Boundary"，Hyperallergic将其列入"2026年纽约最佳展览"。[Andrew Edlin Gallery](https://www.edlingallery.com/exhibitions/beverly-buchanan-ruination-and-regeneration) · [纽约书评](https://www.nybooks.com/articles/2026/12/17/sited-on-the-boundary-beverly-buchanan/)
+3. **法国文化部与外交部12月2日联合宣布，艺术家Clément Cogitore将代表法国参展2028年第62届威尼斯国际艺术双年展**：评委会由法国国家视觉艺术中心主任Martin Bethenod领衔，经Institut français组织遴选后选定；Cogitore创作长期游走于当代艺术与电影的交界处，本届双年展定于2028年4月至11月举行。[法国外交部](https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/clement-cogitore-representera-la-france-a-la-62e-exposition-internationale-d-art-la-biennale-de)
+4. **香港M+博物馆「Lin Tianmiao and Wang Gongxin: Here and There」12月4日开幕，展至2027年5月9日**：首次在香港呈现林天苗与王功新2002年多媒体装置《此时？彼时？》——林天苗以布料与毛发制成的雕塑裙装，与王功新不连贯的六频录像声景并置，同时展出王功新《对话》（1995/2017）与林天苗《黑的一样》（2011）。[M+](https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/)
+
+### Project One 灵感
+1. **「Nostos·墟境」的自我指涉提问："今天的一切，二十年后是否也会被视为新的时代遗存"** - 展览没有停留在回顾已完成的工业废墟，而是把蒸汽、电力、计算机三次工业浪潮并置后，直接把问题指向AI时代当下——提示"遗存"不是一个已经封闭的历史范畴，而是持续生产中的状态。与Project One的接口：Gary Works在记录已停产厂区的同时，也可以主动把镜头转向钢厂里仍在运转的"350美元重砌高炉"等当下场景，用"这也将成为未来遗存"的提问意识去拍摄，让废墟叙事获得面向未来的时间纵深，而不只回望过去。[凤凰网](https://i.ifeng.com/c/8xH1OElKUDi)
+2. **Beverly Buchanan「Ruination and Regeneration」用展览标题本身给出一种方法论范式：废墟与再生不是对立的两极，而是同一个词组里并列的两种状态** - 展览与画册把她近五十年跨媒介实践（绘画、浇筑混凝土、棚屋雕塑、装置记录）统摄进"衰败"与"重生"同时发生这一个标题之下，而非分别处理"废墟记录"与"复兴叙事"。与Project One的接口：canvas中"为什么偏偏是废墟"的提问，或许也可以直接借用这种"反与"的标题逻辑——Gary Works的最终呈现（展览或摄影书）可以尝试用一个同时包含"衰败"与"持续生长"的词组作为结构性标题，让张力直接写在作品的命名里，而非仅停留在内容层面。[Andrew Edlin Gallery](https://www.edlingallery.com/exhibitions/beverly-buchanan-ruination-and-regeneration)
+3. **M+「此时？彼时？」：用双重问号取代确定的地点陈述，让"在场"本身变成悬而未决的疑问** - 林天苗与王功新2002年的装置标题本身就是两个问号，没有给出"此地"或"彼地"的答案，六频录像与声景彼此不连贯地共存，让"身在何处"的确定性被悬置。与Project One的接口：呼应canvas"缺席者的痕迹"节点——Gary Works的素材若涉及退休工人口述与厂区现场影像的交织，也可以借鉴这种"不给出确定答案"的并置策略，让"工人是否还在场、历史是否已经过去"本身成为一个悬置的问句，而非被影像单方面确定下来的结论。[M+](https://www.mplus.org.hk/en/exhibitions/lin-tianmiao-wang-gongxin/)
+
 ## 2026-12-11
 
 ### 艺术圈新闻
