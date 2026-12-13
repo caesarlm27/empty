@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-13
+
+### 艺术圈新闻
+1. **伦敦Camden Art Centre任命Sam Thorne为新任总监，明年3月履新**：现任日本文化中心Japan House London总裁兼CEO的Thorne将接替即将转任Towner Eastbourne的Martin Clark；Thorne此前曾执掌Nottingham Contemporary并担任Tate St Ives艺术总监。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/08/sam-thorne-to-take-on-camden-art-centre-directorship)
+2. **纽约布鲁克林私人美术馆Faurschou New York正式永久关闭，其Greenpoint馆舍建筑即将因公寓开发项目而被拆除**：Hyperallergic报道称该馆此前以"展览暂停"为由悄然停摆逾一年，如今确认不再举办任何展览；创办人Jens Faurschou曾撰文称美国机构正承受日益增长的政治与经济压力。[Hyperallergic](https://hyperallergic.com/faurschou-new-york-officially-shutters-greenpoint-museum/)
+3. **蓬皮杜中心与上海西岸美术馆联合项目「Imagine Reality」将于12月17日开幕**：展览梳理AI时代之前艺术如何制造"现实的幻觉"，从超现实主义延伸至Dan Graham、Thomas Demand、Olafur Eliasson、Alicja Kwade等艺术家的沉浸式装置。[Centre Pompidou](https://www.centrepompidou.fr/en/offer-to-professionals/press-area/imagine-reality)
+4. **英国摄影师Aindreas Scholz双联展「And So I Watch You From Afar / The Most Beautiful Anthropocene」正在布莱顿博物馆展出，展至2027年1月18日**：作品采用氰版与显影式（lumen print）两种19世纪无相机摄影工艺，让植物、水与化学药剂直接在感光材料上留痕，记录环境变化本身。[Brighton Museums](https://brightonmuseums.org.uk/event/and-so-i-watch-you-from-afar-and-the-most-beautiful-anthropocene-by-aindreas-scholz/)
+5. **大都会艺术博物馆公布2027年度"立面委任"与"大厅委任"艺术家：Danh Vo与Sandra Mujinga**：馆长Max Hollein称两位艺术家都把历史处理为"活的、悬而未决的"；Vo将为博物馆立面四个壁龛创作新作（2027年9月起展出），Mujinga将为大厅创作场域特定装置。[Hyperallergic](https://hyperallergic.com/danh-vo-and-sandra-mujinga-selected-for-met-museum-commissions/)
+
+### Project One 灵感
+1. **Faurschou私人美术馆建筑被判"拆除"：机构空间与工业空间共享同一套资本逻辑** - 被视为恒久、受保护的艺术机构建筑，最终也会因地产开发而被判定为"该拆的旧建筑"，这拆穿了"艺术机构空间"与"废弃工厂空间"之间看似天然的等级差异。与Project One的接口：呼应canvas"为什么偏偏是废墟"节点——Gary Works所在的"企业城镇"逻辑（资本决定何处该被废弃、何处该被保留）并非钢铁业独有，而是同一套资本对空间生死判决的逻辑在不同行业的重复发生，为项目的废墟叙事提供了超越"工业衰败特殊论"的更普遍参照。[Hyperallergic](https://hyperallergic.com/faurschou-new-york-officially-shutters-greenpoint-museum/)
+2. **Aindreas Scholz的无相机摄影：让土地本身的物质（植物、水、化学反应）直接显影，而非镜头中介的再现** - 氰版与lumen print工艺让环境变化的痕迹不经由相机的"观看"就直接烙印在感光材料表面，摄影师的角色从"拍摄者"退为"提供场地的人"。与Project One的接口：直接呼应Anna Tsing的contamination理论与canvas中"记录与重构之间的张力"——若Gary Works尝试用厂区现场采集的锈蚀粉尘、油污或积水直接接触感光材料制作"非镜头"影像，废墟的物质性将不再经过摄影师的构图选择被转译，而是让铁锈带本身"自己显影"，为"证据性"提供一种比取景更直接的操作方案。[Dodho](https://www.dodho.com/the-most-beautiful-anthropocene-by-aindreas-scholz-when-nature-creates-the-photograph/)
+3. **大都会馆长谈Danh Vo与Sandra Mujinga："两位艺术家都把历史当作活的、尚未尘埃落定之物"** - 这句委任声明没有把"历史"处理为博物馆橱窗里封存完毕的过去，而是强调其持续变动、未完成的状态。与Project One的接口：直接呼应Tereza Zelenkova笔记中"死亡带来新生"与Anna Tsing"没有未被污染的过去可以回去"——Gary Works的编辑逻辑或许也该抵抗把铁锈带处理成"已经盖棺定论的衰亡史"的诱惑，转而呈现它作为一个仍在持续变动（部分区域复产、部分持续锈蚀、工人社群仍在重组）的、悬而未决的现在进行时。[Hyperallergic](https://hyperallergic.com/danh-vo-and-sandra-mujinga-selected-for-met-museum-commissions/)
+
 ## 2026-12-12
 
 ### 艺术圈新闻
