@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-14
+
+### 艺术圈新闻
+1. **佳士得公布2026年度全球成交总额达85亿美元，创历史最佳战绩**：拍卖成交额65亿美元，同比增长40%；私人洽购总额19亿美元创纪录，23件作品成交额超1500万美元；整体成交率达90%，为疫情以来最好表现。[The Art Newspaper](https://theartnewspaper.com/2026/12/11/christies-projects-85bn-in-global-sales-for-2026-its-highest-result-ever)
+2. **德国卡塞尔Fridericianum美术馆任命Maurin Dietrich与Julia Grosse为联合总监，开创该机构历史上首次"双主任"领导模式**：两人将接替在任七年的Moritz Wesseler；Grosse曾联合创办非洲艺术平台Contemporary And（C&），并在柏林Gropius Bau担任策展顾问五年。[ArtReview](https://artreview.com/news-maurin-dietrich-and-julia-grosse-to-head-fridericianum/)
+3. **「当我们谈及摄影书时，我们在谈什么」中德摄影书联展12月16日于上海歌德学院文化教育处开幕**：联展集结德国摄影书奖与无像Imageless摄影样书奖作品，由无像创办人倪梁与策展人施瀚涛对谈揭幕，展至2027年1月20日，免费开放。[Goethe-Institut](https://www.goethe.de/ins/sha/zh/ver.cfm?event_id=27402269)
+4. **世界新闻摄影比赛（World Press Photo）2027赛季12月1日正式开放报名，首次增设"自然"与"体育"两项大奖**：赛事延续免费报名机制，获奖者各得1000欧元，年度照片大奖额外获10000欧元；获奖名单将于2027年4月8日公布。[PetaPixel](https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/)
+5. **北京永乐2026秋季拍卖预展12月9日至11日于王府井乐璟艺术中心举行**：预展涵盖12个品类20个专场，常玉《盆果》与格哈德·里希特《抽象画(607-2)》等重要拍品亮相，期间每日向公众免费开放。[北京日报](https://news.bjd.com.cn/2026/12/09/12061235.shtml)
+
+### Project One 灵感
+1. **Jamil Fatti个展「Songs of Loving Late」12月4日于芝加哥Filter Photo开幕** - 展览始于艺术家姑母"Mama Fatty"的离世：他原计划赴冈比亚为此次展览拍摄新作，启程前一周噩耗传来，影像由此从"记录"被迫转向"悼念"。与Project One的接口：缺席本身成为拍摄的起点而非终点，呼应canvas中"缺席者的痕迹"节点——如何在无法亲历现场之后，仍然完成一次记录？[相关链接](https://www.all-about-photo.com/photography-exhibition/4597/jamil-fatti-songs-of-loving-late)
+2. **Chris Killip摄影集《North》（Thames & Hudson，2026，Mark Holborn编）：英格兰北部工业衰败的四十年回望** - 收录1975-1986年间拍摄于英格兰东北部与矿工大罢工现场的照片，近半数首次公开；Holborn在随书文章中写道，我们今天身处的世界，与Killip四五十年前目睹的同样支离破碎。与Project One的接口：为"美国铁锈带"提供了一个英国对照组——同一段去工业化历史，不同大陆的废墟如何被记录、编辑、重新讲述成书。[相关链接](https://www.thamesandhudson.com/products/chris-killip-north)
+3. **Daniel Shea《Blisner, IL》：用多个真实地点拼合出一座虚构的铁锈带小镇** - Shea将伊利诺伊州多处拍摄的影像拼接、虚构为一座名叫"Blisner"的去工业化小镇，呈现矿业纪念碑、锻造车间与铁轨细节中残留的工业遗迹。与Project One的接口：直接对应Curran Hatleberg"比现实更真实的虚构"方法论与canvas中"记录与重构"的张力——废墟题材或许允许、甚至需要虚构介入才能被完整讲述。[相关链接](https://lenscratch.com/2015/03/daniel-shea-blisner-il/)
+
 ## 2026-12-13
 
 ### 艺术圈新闻
