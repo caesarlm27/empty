@@ -11,6 +11,17 @@ tags:
 
 ---
 
+## 2026-12-15
+
+### 艺术圈新闻
+1. **英国特纳奖（Turner Prize）2026年得主Simeon Barclay，获奖作品名为《The Ruin》**：12月10日于米德尔斯堡颁奖，作品被评委称为"对英格兰北部后工业时代特定阶级与地方生活经验的反思"，巴克利出身约克郡哈德斯菲尔德，获奖感言称"这是为所有曾被断言一事无成的人而获得的"。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/10/simeon-barclay-wins-turner-prize)
+2. **巴黎圣母院新彩窗引发保护与当代介入之争**：Claire Tabouret设计的六扇新彩窗12月7日由马克龙揭幕后争议持续发酵，极右翼领袖勒庞12月上旬公开承诺若当选总统将恢复Viollet-le-Duc的19世纪原彩窗；巴黎大主教则为当代设计辩护。[Hyperallergic](https://hyperallergic.com/marine-le-pen-vows-to-remove-contemporary-stained-glass-works-from-notre-dame-if-elected/)
+3. **Art Basel迈阿密海滩2026年度"Icon Artist Gold Award"（终身成就奖）授予Howardena Pindell**：12月3日颁奖典礼由策展人Donna De Salvo颁发，表彰其长期以来的抽象拼贴画实践与直接介入种族正义议题的创作生涯。[Art Basel](https://www.artbasel.com/stories/art-basel-miami-beach-gold-awardees-2026-howardena-pindell-apichatpong-weerasethakul-julie-mehretu)
+
+### Project One 灵感
+1. **Barclay《The Ruin》：把"废墟"从被拍摄的工业景观，转移到"阶级与地方生活经验"本身** - 这件获奖作品并非摄影，而是一件反思后工业英格兰北部生活经验的作品（据报道融合了影像装置与口述）；与Project One的接口：废墟题材未必需要停留在"拍摄废弃建筑"这一层，也可以像Barclay一样，把铁锈带的废墟处理为"被遗忘者的阶级经验"本身——这与canvas中"缺席者的痕迹"节点形成新的方法论参照。[Tate新闻稿](https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026)
+2. **巴黎圣母院彩窗之争：谁有权利"重写"一处历史遗迹** - 争议焦点在于：19世纪的旧彩窗该被原样保存，还是该被当代创作取代、旧物退入博物馆？与Project One的接口：直接呼应canvas中"介入与矛盾"节点——在废墟/历史遗存中放入新的东西，是记录的延续还是对原初证据的覆写？这与Tereza Zelenkova"没有未被污染的过去可以回去"形成呼应，也为Project One提供了一个"介入是否正当"的现实公共辩论案例。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/11/newly-installed--notre-dame-contemporary-tabouret-stained-glass-windows-controversy-french-heritage-debate--2027-presidential-election)
+
 ## 2026-12-14
 
 ### 艺术圈新闻
