@@ -11,6 +11,18 @@ tags:
 
 ---
 
+## 2026-12-16
+
+### 艺术圈新闻
+1. **日本摄影师冈田敦个展「幻の馬 Yururi Island 1950–2026」12月1日于东京都写真美术馆开幕**：展览呈现他历时15年记录北海道根室近海无人岛「尤鲁日岛」野生马群的影像，马群数量从他2011年初访时的12匹锐减至2024年的2匹，展至2027年1月17日。[Tokyo Art Beat](https://www.tokyoartbeat.com/en/events/-/Atsushi-Okada-Phantom-Horses-Yururi-Island-19502026/B6131856/2026-12-01)
+2. **詹姆斯·特瑞尔个展「Something Old, Something New, Something Borrowed, Something Blue」11月12日于纽约Almine Rech画廊开幕**：这是特瑞尔与该画廊合作三十余年来的第13次个展，也是双方首次在美国本土合作展出，新作《Afrum Violet》延续其经典的Cross Corner光影投影系列，展至2027年1月30日。[designboom](https://www.designboom.com/art/james-turrell-new-york-gallery-almine-rech-something-old-new-borrowed-blue/)
+3. **Neïl Beloufa个展「Algospeak」12月3日于里斯本MAC/CCB美术馆开幕**：艺术家在此次葡萄牙首展中将展馆改造成一个由算法与传感器驱动的互动装置，灵感源自一项"是否支持轰炸阿拉丁虚构城市阿格拉巴"的网络调查，探讨虚构叙事如何在网络时代获得等同于事实的可信度，展至2027年4月。[Visit Lisboa](https://www.visitlisboa.com/en/events/algospeak-neil-beloufa)
+4. **意大利画家Luigi Zuccheri（1904–1974）迄今规模最大的机构回顾展12月5日于博尔扎诺Museion美术馆开幕**：展览并置其跨越创作生涯的风景绘画与逾200件蜂蜡雕塑，聚焦人、动物与自然之间比例错位的关系，展至2027年5月17日。[e-flux](https://www.e-flux.com/announcements/6786456/luigi-zuccheri)
+
+### Project One 灵感
+1. **冈田敦「幻の馬」：十五年记录一群正在消失的马——记录本身能否对抗灭绝？** - 尤鲁日岛是一座无人岛，马群自1950年代被遗留在岛上后便自生自灭；冈田敦从2011年持续拍摄至今，眼睁睁看着马的数量从12匹减到2匹，影像成为这一群体即将彻底"缺席"之前最后的痕迹。与Project One的接口：直接呼应canvas"缺席者的痕迹"节点——若Gary Works的某些工业遗存（建筑、设备、乃至退休工人群体）也正处于类似"数量递减、终将归零"的进程中，这种"长期跟踪直至消失"的记录方法论提供了一个比单次拍摄更贴近"缺席"本质的操作范式。[Tokyo Art Beat](https://www.tokyoartbeat.com/en/events/-/Atsushi-Okada-Phantom-Horses-Yururi-Island-19502026/B6131856/2026-12-01)
+2. **Beloufa「Algospeak」：一项虚构的网络调查如何获得等同于事实的可信度** - 展览的出发点是一则关于"是否支持轰炸虚构城市"的调查，参与者的互动数据被系统实时记录，讨论虚构与事实之间的边界如何被算法悄然抹平。与Project One的接口：与Artist Research中Taryn Simon「摄影的证据性是被构造的」形成跨媒介呼应——Gary Works若涉及口述史与影像的拼贴重构，也需警惕"重构"本身在观众眼中如何悄然升级为"事实"，这正是项目"记录与重构之间的张力"节点需要持续追问的问题。[Visit Lisboa](https://www.visitlisboa.com/en/events/algospeak-neil-beloufa)
+
 ## 2026-12-15
 
 ### 艺术圈新闻
