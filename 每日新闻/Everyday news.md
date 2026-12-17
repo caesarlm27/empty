@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-17
+
+### 艺术圈新闻
+1. **纽约现代艺术博物馆（MoMA）因接待OpenAI圣诞酒会，12月11日遭艺术家与活动人士"游击投影"抗议**——The Illuminator与Department of Class Solidarity在美术馆外墙投射抗议标语，质疑MoMA接受科技资本资金的立场 [Hyperallergic](https://hyperallergic.com/artists-protest-momas-openai-party-with-guerrilla-projection-on-museum-facade/)
+2. **Hyperallergic 12月15日发布年度评选「2026全球最佳展览」**，由副主编Lisa Yin Zhang以Édouard Glissant的"群岛性思维"（archipelagic thinking）为框架统摄全文，榜单以已故策展人Koyo Kouoh主持的本届威尼斯双年展主题展「In Minor Keys」开篇 [Hyperallergic](https://hyperallergic.com/the-best-art-shows-around-the-world-in-2026/)
+3. **法国梅斯蓬皮杜中心（Centre Pompidou-Metz）12月5日开幕法国艺术家Juliette Minchin个展「Des Cendres je surgis」（灰烬中我升起）**，展至2027年3月28日 [Centre Pompidou-Metz](https://www.centrepompidou-metz.fr/en/centre-pompidou-metz)
+4. **同日（12月5日）蓬皮杜梅斯中心另开幕建筑师坂茂（Shigeru Ban）回顾展「Bâtir un monde meilleur」（建造一个更好的世界）**，展至2027年8月30日，聚焦其纸管与回收材料的人道主义建筑实践 [Centre Pompidou-Metz](https://www.centrepompidou-metz.fr/en/centre-pompidou-metz)
+
+### Project One 灵感
+1. **Juliette Minchin「灰烬中我升起」：用材料、灯光、气味与声音营造沉浸式"灰烬"空间**——直接呼应Artist Research中David Campany"A Handful of Dust"的核心命题（尘埃=被压抑而归来之物），但把尘埃从"被拍摄的视觉对象"推进为可嗅、可听、可触的身体性在场，提示Project One：废墟中的"缺席"或许不必只靠影像来记录，气味与声音也能让它重新可感
+2. **Hyperallergic年度榜单以"群岛性思维"统摄全球展览**——用非线性的、跨地域的群岛式连接取代单一的历史叙事主线，为废墟摄影项目提供一种策展方法论参考：美国铁锈带的个案无需被组织成一条完整的衰败史，而可以是彼此呼应、互不隶属的"岛屿"
+3. **坂茂「建造一个更好的世界」：用纸管等轻质、可降解材料介入灾难/废墟现场**——与John Divola在Zuma废弃屋中搭建临时场景的"介入"手法形成对照：一个是建筑师以实用主义姿态临时重建，一个是艺术家以矛盾姿态临时侵入，两种"介入"背后对"废墟该如何被对待"给出了相反的答案
+
 ## 2026-12-16
 
 ### 艺术圈新闻
