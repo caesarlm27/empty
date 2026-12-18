@@ -11,6 +11,18 @@ tags:
 
 ---
 
+## 2026-12-18
+
+### 艺术圈新闻
+1. **M+五周年：香港博物馆如何重塑了本地艺术生态，下一步走向何方** - The Art Newspaper 12月16日刊发长文回顾M+自2021年开馆五年来对香港艺术生态的塑造；馆长Suhanya Raffel将"成功"定义为"转型"——"我们已经无法想象一个没有M+的香港"，文章并提及M+正与MoMA、蓬皮杜中心商讨建立三方联盟。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/16/five-years-of-m+-museum-changed-hong-kongs-art-scene)
+2. **Aperture 2026冬季刊（No.265）12月3日出版，黎巴嫩摄影师Myriam Boulos客座主编** - Boulos以记录贝鲁特港口爆炸、经济崩溃与社会抗争时期日常生活的日记体摄影著称（代表作《What's Ours》），此次首次由Aperture邀请客座主编冬季刊。[Aperture/Zinio](https://www.zinio.com/publications/aperture/1119/issues/737350)
+
+### Project One 灵感
+1. **湖南宁乡Wumuchong矿区复兴项目：法国艺术家Sarah Venturi用回收煤灰制成颜料"Meitanba Black"** - 中法修复团队在这座已停产的煤矿聚落里，把本该被当作污染物清除的煤灰直接炼成绘画颜料本身；另一位法国艺术家Cyril Jarton则设计了"煤炭坝水车"装置。与Project One的接口：尘埃不再只是被拍摄、被记录的对象，而可以直接成为图像的物质媒介本身——这与Meghann Riepenhoff让污染物"自己显影"的逻辑同构，也为Gary Works的高炉粉尘、锈蚀颗粒提供了"废料即颜料"的具体操作范式。[China Daily](https://www.chinadaily.com.cn/a/202512/05/WS6932e60fa310d6866eb2d247.html)
+2. **Myriam Boulos的日记体摄影方法论：以局内人的身体长期浸泡在危机现场，而非保持记录者的安全距离** - 她用近十年时间拍摄贝鲁特港口爆炸、金融崩溃与"十月革命"抗争中亲友与自己的日常身体，影像密度来自"在场"而非"旁观"。与Project One的接口：废墟田野调查中"局内人/局外人"的伦理位置始终悬而未决，Boulos提示一种可能——与其追求纪实摄影的中立凝视，不如承认记录者自己也是被废墟缓慢改变的对象之一。[Aperture](https://aperture.org/tag/myriam-boulos/)
+
+---
+
 ## 2026-12-17
 
 ### 艺术圈新闻
