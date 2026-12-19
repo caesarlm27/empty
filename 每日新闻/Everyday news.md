@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-19
+
+### 艺术圈新闻
+1. **佳士得之后苏富比公布2026年度总成交额达97亿美元，双双刷新历史纪录** - 继佳士得12月11日公布全年85亿美元（创其史上最佳）后，苏富比12月17日宣布年度总成交额约97亿美元（含地产业务，口径与佳士得不完全可比），为该行史上最佳年度战绩。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026)
+2. **爱尔兰国家博物馆任命Audrey Whitty为新任馆长** - 任命于12月4日公布，她将于2027年1月接替代理馆长Éimear O'Connor正式履新。[Travel Extra](https://www.travelextra.ie/audrey-whitty-appointed-director-of-national-museum-of-ireland/)
+3. **洛杉矶艺博会（LA Art Show）公布2027年阵容：北爱尔兰艺术家Jack Coulter美国首秀，并将首次公开一座16英尺高「中东和平纪念碑」** - 12月12日报道，该纪念碑由"全球和平倡议"委任制作，概念源自11岁女孩Zoya Eshwar，展会定于2027年1月6日至10日于洛杉矶会展中心举行。[Resident](https://resident.com/events/2026/12/12/la-art-show-2027-jack-coulter-peace-monument)
+4. **爱尔兰科克Glucksman美术馆群展「Tidal Flows」持续展出** - 11月28日开幕，探讨水在当代艺术中的能量与空间，其中一件作品由爱尔兰与英国沿海的实时潮汐数据触发，随涨潮落潮播放不同声音，展至2027年4月11日。[e-flux](https://www.e-flux.com/announcements/6788402/tidal-flows)
+
+### Project One 灵感
+1. **Marchand & Meffre「Les Ruines de Kyoto」：用生成式AI把一座活着的城市提前变成废墟** - 这对以《底特律的废墟》成名的摄影师在京都将AI生成的"废墟幻象"与实拍影像并置展出，二者几乎难以分辨——与Project One"记录与重构"的核心张力直接呼应：当废墟可以被算法预先制造出来，"记录"本身还剩下什么？[KYOTOGRAPHIE](https://www.kyotographie.jp/en/programs/2026/yves-marchand-romain-meffre/)
+2. **苏富比/佳士得的年度成交纪录，与铁锈带的持续撤离构成镜像** - 两大拍卖行同时刷新有史以来最高年度战绩，恰与Gary Works式的缓慢锈蚀、产业撤退并置——繁荣与废墟共享同一套全球资本逻辑，只是显影在不同的地理坐标上。
+3. **「Tidal Flows」的潮汐触发声音装置：让自然节律本身成为"作者"** - 作品不描绘潮汐，而是直接被潮汐数据"演奏"，提供了一种不经摄影师之手记录自然过程的方法，可供Project One思考废墟中风化、锈蚀等物理过程如何自我"显影"，而非仅被动地被拍摄。
+
 ## 2026-12-18
 
 ### 艺术圈新闻
