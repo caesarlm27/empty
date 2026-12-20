@@ -11,6 +11,16 @@ tags:
 
 ---
 
+## 2026-12-20
+
+### 艺术圈新闻
+1. **惠特尼美术馆「Lichtenstein社区壁画」项目12月17日于纽约Moynihan火车站大厅举行，逾500名公众参与者共同完成Roy Lichtenstein生前未竟的1997年贝拉吉奥酒店壁画草图**：艺术家之子Mitchell Lichtenstein放下第一枚标志性Ben-Day圆点贴纸后，公众以数字编号贴纸逐一填满等比例复刻的壁画；完成作品自12月18日起在大厅公开展示至2027年1月17日，同时展出全部参与者姓名。[Whitney](https://whitney.org/events/moynihan-26-lichtenstein-community-mural) · [Finestre sull'Arte](https://www.finestresullarte.info/en/modern-art/roy-lichtenstein-was-unable-to-complete-this-mural-now-500-people-have-finished-it)
+2. **美国钢铁公司宣布追加4.75亿美元投资，于Gary Works新建第二台真空脱气装置**：该设备用于精炼钢水、支持汽车用超低碳钢材生产，预计2028年第二季度投产，是继2026年3月1.47亿美元初期授权后的扩大投资，恰逢该厂14号高炉重砌完工、全部四座高炉已全线运转之际。[SteelOrbis](https://www.steelorbis.com/steel-news/latest-news/us-steel-to-invest-475-million-at-gary-works-1498842.htm)
+
+### Project One 灵感
+1. **Gary Works 4.75亿美元新设备投资：废墟叙事与资本扩张在同一厂区继续并行发生，为"contamination"理论提供最新的具体数字证据** - 这笔投资紧随14号高炉重砌与锡薄板厂复产之后，再次证明Gary Works从未是单向滑向废弃终局的静态遗址，而是持续被资本重新定价、部分车间被选择性续命的复合现场。与Project One的接口：可以在Gary系列的文字阐述或档案注释中明确标注每张照片拍摄时点对应的具体投资/谈判阶段，让画面中呈现的"废墟"状态始终携带一个可核查的资本时间戳，直接呼应canvas中Anna Tsing"没有未被污染的过去可以回去"的命题。[SteelOrbis](https://www.steelorbis.com/steel-news/latest-news/us-steel-to-invest-475-million-at-gary-works-1498842.htm)
+2. **惠特尼「社区壁画」：让"缺席的原作者"（已故的Lichtenstein）与"在场的大众"共同完成同一件未竟之作** - 项目没有用修复或临摹的方式填补艺术家留下的空缺，而是直接邀请500名陌生公众以编号贴纸的方式，用集体的、匿名的劳动去完成一件被死亡中断的构想；最终作品把每一位参与者的姓名并列展出，让"完成"本身成为可见的、分布式的署名行为。与Project One的接口：呼应canvas"缺席者的痕迹"与"记录与重构之间的张力"节点——Gary Works的工人与社区同样是这片厂区真正的"未竟作者"，Project One或可借鉴这种"集体完成缺席者遗留之物"的参与式方法论，考虑邀请前钢厂工人或其后代以某种具体的物理动作（而非单纯口述采访）参与进最终作品的完成过程，让重构本身带有可见的协作痕迹。[Whitney](https://whitney.org/events/moynihan-26-lichtenstein-community-mural)
+
 ## 2026-12-19
 
 ### 艺术圈新闻
