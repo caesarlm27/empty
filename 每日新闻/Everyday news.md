@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-21
+
+### 艺术圈新闻
+1. **加纳艺术家El Anatsui版画回顾展「Prints and Play」12月19日于费城艺术博物馆开幕**：这是该馆首次全面呈现Anatsui跨越1980年代至今的版画实践，收录逾90件作品，由其长期合作者Chika Okeke-Agulu策展，展至2027年5月2日；与此同时他的大型瓶盖织毯雕塑将在该馆Williams Forum同期展出至2027年4月。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/16/el-anatsui-printmaking-practice-philadelphia-museum-exhibition)
+2. **台湾西螺小镇艺术节「阿嬤的家」（A Ma De Jia）12月20日闭幕**：由策展人谢宇婷选址浊水溪畔的老镇西螺，将16家来自台湾、香港与中国大陆的画廊作品嵌入徐氏宗祠等十座历史建筑，呈现国际当代艺术与地方宗族遗产的并置。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/15/exhibiting-grandmas-house-new-taiwanese-art-fair-pairs-international-contemporary-art-local-heritage)
+3. **纽约El Museo del Barrio执行总监Patrick Charpenel将于2027年卸任**：Charpenel执掌这座聚焦拉丁裔与波多黎各社群的文化特定机构长达十年，12月17日Hyperallergic报道其去向与继任搜寻尚未公布。[Hyperallergic](https://hyperallergic.com/patrick-charpenel-to-step-down-from-el-museo-del-barrio/)
+4. **上海歌德学院「德文摄影书奖与无像摄影样书奖」联展12月16日开幕**：由策展人倪梁、施瀚涛对谈揭幕，并置德国摄影书奖（历史逾40年）与无像Imageless已举办七届的样书奖获奖作品，展至2027年1月20日。[歌德学院](https://www.goethe.de/ins/sha/zh/ver.cfm?event_id=27402269)
+
+### Project One 灵感
+1. **El Anatsui的瓶盖织毯：谁的废料被允许升格为可悬挂的"艺术"** - Anatsui用废弃酒瓶金属盖拼接成巨幅织物雕塑，让被丢弃的工业/消费残渣获得与古典绘画同等的展示地位与机构认可。与Project One的接口：直接呼应canvas"废料即颜料"的方法论参照（对应此前Meitanba Black煤灰颜料灵感）——若Gary Works的锈蚀钢片、炉渣颗粒也能被处理为可悬挂、可收藏的物质形式，便是在追问同一个问题：谁的工业废料配得上被重新命名为艺术，而不只是被清运掉的垃圾。
+2. **「阿嬤的家」：把国际当代艺术嵌进正在老去的宗族聚落，而非把聚落改造成白盒子** - 策展人刻意选在徐氏宗祠等历史建筑办展，让场馆本身携带的家族记忆与展览内容形成互文，这与此前南京「墟·境」选址植物染坊博物馆的逻辑完全同构。与Project One的接口：进一步印证canvas"记录与重构之间的张力"节点——为Gary Works寻找展出场地时，优先选择仍带着使用痕迹、尚未被"白盒子化"的产业空间（而非标准美术馆），能让展览容器本身替代一部分文字阐述的工作。
+3. **摄影书奖联展：让"编辑/排序"本身成为可见的、被评判的创作行为** - 德文摄影书奖与无像样书奖评选的核心不是单张影像，而是一本书如何通过页面顺序、装帧与节奏讲述一段叙事，这把摄影的"构造性"从单张画面延伸到整本书的结构层面。与Project One的接口：呼应canvas引用巴特与Taryn Simon对摄影证据性的质疑——Gary Works系列最终若以摄影书形式呈现，"记录与重构之间的张力"将不只发生在拍摄瞬间，也将持续发生在编辑台上，每一次排序选择都是一次重构行为，这本身值得在项目阐述中被明确承认。[歌德学院](https://www.goethe.de/ins/sha/zh/ver.cfm?event_id=27402269)
+
 ## 2026-12-20
 
 ### 艺术圈新闻
