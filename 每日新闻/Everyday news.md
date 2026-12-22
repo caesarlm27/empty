@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-22
+
+### 艺术圈新闻
+1. **MoMA摄影部代理首席策展人Roxana Marcoci获颁2026年度Bega Art Prize**：12月11日罗马尼亚蒂米什瓦拉Kunsthalle Bega公布，这一通常授予40岁以下罗马尼亚策展人的奖项本届罕见地改为对资深策展人的荣誉表彰，以肯定Marcoci长期执掌MoMA摄影收藏与策展方向的职业生涯，奖金5000欧元并邀请其在Kunsthalle Bega策划一场展览。[e-flux](https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize) · [menafn](https://menafn.com/1112139920/Roxana-Marcoci-Wins-2026-Bega-Art-Prize)
+2. **阿姆斯特丹Foam摄影博物馆公布将于2027年1月29日呈现意大利摄影师Lisetta Carmi（1924–2022）大型回顾展「Kinship」**：展览由Foam与热那亚Archivio Lisetta Carmi合作策划，集中呈现她1960年代拍摄热那亚跨性别社群与港口码头工人（camalli）劳动状况的两组经典档案。[Foam](https://www.foam.org/events/lisetta-carmi)
+3. **中国美术馆「悲鸿生命——徐悲鸿收藏与艺术展」对公众开放**：12月14日媒体报道，该展由中国美术馆与北京市文物局联合主办，展出徐悲鸿纪念馆藏作品逾200件，展至2027年1月17日，其中古代书画代表作《八十七神仙卷》仅展至12月25日。[科技日报](https://www.stdaily.com/web/gdxw/2026-12/14/content_629667.html)
+4. **第19届伊斯坦布尔双年展公布主题与概念框架「风暴之心：生命的颤栗，自由的实践」**：由策展人刘鼎与卢迎华主持的新闻发布会12月1日于伊斯坦布尔Artİstanbul Feshane举行，双年展定于2027年9月18日至11月14日举办，将集结逾50位艺术家与团体，聚焦不确定性时代下"生命"与"自由"的关系。[e-flux](https://www.e-flux.com/announcements/6788608/heart-of-the-storm-trembling-of-life-practice-of-freedom) · [Hürriyet Daily News](https://www.hurriyetdailynews.com/19th-istanbul-biennial-announces-title-conceptual-framework-230078)
+
+### Project One 灵感
+1. **Lisetta Carmi「Genova, il porto」(1964)：伪装身份换来的劳动现场在场权** - 她谎称自己是某位码头工人的表亲，才得以进入热那亚港口拍摄工人徒手搬运冷冻动物尸体等高强度体力劳动场景，这批影像此次与她拍摄跨性别社群的作品并置展出，以「Kinship（亲缘）」为题重新连接两组看似无关的边缘身体档案。与Project One的接口：呼应canvas"缺席者的痕迹"节点——Carmi靠编造身份换取的短暂"在场"提示一种方法论风险与可能性并存的路径：若Gary Works需要进入仍有工人活动的车间或社区内部空间，拍摄者与被摄者之间的信任/伪装关系本身，或许也值得被诚实地写入项目的方法论自述，而非隐去。[Foam](https://www.foam.org/events/lisetta-carmi)
+2. **伊斯坦布尔双年展「风暴之心」：把"不确定性"本身设为策展主题，而非某个具体灾难或地点** - 刘鼎与卢迎华没有选择聚焦某一场具体的冲突或衰败现场，而是把"生命的颤栗"与"自由的实践"设为贯穿全场的抽象框架，让不同地域的具体案例都能被纳入同一套关于脆弱性与能动性的论述。与Project One的接口：呼应canvas中Anna Tsing"没有未被污染的过去可以回去"的命题——Gary Works的文字阐述若想避免被单一城市的衰落叙事局限，或可借鉴这种"以状态而非地点命名"的策展语言，把铁锈带的具体案例上升为对"不确定时代如何生存"的更普遍追问。[e-flux](https://www.e-flux.com/announcements/6788608/heart-of-the-storm-trembling-of-life-practice-of-freedom)
+3. **Roxana Marcoci的"资深策展人荣誉奖"：谁有权被追认为摄影史的书写者** - Bega Art Prize罕见地打破"40岁以下"的常规门槛，专门为一位任职近二十年的在职策展人设立特别表彰，等于机构主动承认"摄影史"本身是被具体策展人的长期判断持续塑造、而非自然沉淀而成。与Project One的接口：呼应Artist Research中Taryn Simon对摄影证据性的质疑——若Gary Works未来希望进入某种机构叙事或摄影史序列，拍摄者本人同样需要诚实面对"谁的长期在场与反复编辑，最终决定了这段历史被记住的方式"这一问题。[e-flux](https://www.e-flux.com/announcements/6788946/roxana-marcoci-receives-the-2026-bega-art-prize)
+
 ## 2026-12-21
 
 ### 艺术圈新闻
