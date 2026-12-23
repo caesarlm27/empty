@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-23
+
+### 艺术圈新闻
+1. **NGV Triennial 2026于12月13日在墨尔本维多利亚国立美术馆开幕**：第四届展览集结近百位艺术家与团体，Jenny Holzer、Wolfgang Tillmans、Zanele Muholi、Ocean Vuong等在列，展至2027年4月11日，免费开放。[NGV官方页面](https://www.ngv.vic.gov.au/exhibitons/triennial-2026/)
+2. **David Letterman与Julia Roberts"高空抛漆"行为画作为New Museum慈善拍卖**：两人重演Letterman经典深夜秀"从屋顶扔东西"桥段，将颜料罐从屋顶抛向画布完成作品《Splat》，所得将用于支持该馆教育项目，竞拍于12月21日截止。[Ocula报道](https://ocula.com/magazine/art-news/david-letterman-julia-roberts-new-museum-auction/)
+3. **梵高《盛开的栗树》（Châtaigniers en fleurs）11月18日于苏富比以1.904亿美元刷新梵高个人拍卖纪录**：该作此前涉及一桩纳粹时期归属权争议，在拍卖前一日由双方家族达成和解后才得以上拍。[SCMP报道](https://scmp.com/news/world/united-states-canada/article/3375017/van-gogh-painting-sells-record-us1904-million-after-dispute)
+4. **摄影师David Katzenstein新书《Between One and Another》由Hirmer出版社于12月推出**：收录其纽约摄影师生涯中横跨25个国家的144幅作品，以记忆与延续性而非决定性瞬间为组织线索。[All About Photo介绍](https://www.all-about-photo.com/photography-book/3310/david-katzenstein-between-one-and-another)
+5. **上海博物馆东馆「大音希声：八大山人诞辰四百周年书画艺术大展」12月19日开幕**：纪念明末清初画家八大山人诞辰四百周年，集中呈现其书画艺术成就。[澎湃新闻report](https://m.thepaper.cn/newsDetail_forward_34738318)
+
+### Project One 灵感
+1. **摄影师朱为民（Weimin Chu）的"烂尾楼"系列**：记录西安、青岛等地居民在未完工、无水无电的高层建筑中长期居住的状态，曾获2023年世界新闻摄影比赛亚洲区荣誉提名。评委称赞其用光影与负空间对比人的微小与建筑的庞大空洞——与 Project One 中"废墟不是终点而是被迫延续的生活状态"高度呼应，提供了"美国铁锈带"之外的东方对照样本。[SCMP报道](https://www.scmp.com/lifestyle/arts-culture/article/3220289/chinese-photographer-shedding-light-countrys-unfinished-building-problem-and-those-living-them-last)
+2. **Tong Lam「Abandoned Futures / Cities in Ruins」广州城中村摄影项目**：多伦多大学历史学者兼摄影师长期记录广州先村在城市更新中从"诗意农田"变为"反乌托邦废墟片场"的过程，以光箱广告与真实拆迁现场并置，揭示"建造奇迹"与"毁灭废墟"共享同一资本逻辑——直接对应 Anna Tsing 的 contamination 理论：没有未被污染的过去可以回去。[U of T Magazine](https://magazine.utoronto.ca/research-ideas/culture-society/cities-in-ruins-tong-lam-photography-in-asia-abandoned-futures/)
+3. **摄影师孟伟（Meng Wei）"Unfinished Buildings"系列**：始于十余年前的毕业创作，持续至今仍在拍摄中国郊区"骨架状"烂尾大楼。这种"十年后仍在拍摄"的长线实践，提示 Project One 可以把"记录与重构"理解为一个没有终点、持续与废墟共处的过程，而非一次性的采集动作。[Sixth Tone专访](https://www.sixthtone.com/news/1007076/china%2C-unfinished-the-skeletal-cityscapes-of-photographer-meng-wei)
+
 ## 2026-12-22
 
 ### 艺术圈新闻
