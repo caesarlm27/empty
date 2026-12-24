@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-24
+
+### 艺术圈新闻
+1. **上海西岸美术馆与蓬皮杜中心联合展陈第二轮常设展《想象现实》12月18日开幕**：汇集近80件蓬皮杜馆藏原作，跨越20世纪初至21世纪的绘画、摄影、影像及装置，展期至2028年5月14日。[凤凰网报道](https://feng.ifeng.com/c/8yBniaeY0lI)
+2. **MoMA「Robert Pruitt: First Look」12月18日开幕**：作为美术馆年末新开展览之一，将持续展至2027年春。[MoMA展览日历](https://www.moma.org/calendar/exhibitions/)
+3. **Hauser & Wirth宣布代理洛杉矶艺术家rafa esparza**：esparza以土坯（adobe）雕塑与绘画关注社区议题著称，将与长期合作画廊Commonwealth and Council共同代理，12月在巴塞尔迈阿密海滩展位首次亮相。[ARTnews报道](https://www.artnews.com/art-news/market/hauser-and-wirth-rafa-esparza-artist-representation-1234805615/)
+4. **Magnum Photos发布年度「Photographers' Selection 2026」**：由联合主席Newsha Tavakolian与Lorenzo Meloni从全体成员今年作品中精选而成，12月23日上线。[Magnum官网](https://www.magnumphotos.com/newsroom/magnum-the-photographers-selection-2026)
+5. **ICP公布新展「Fallout: American Science and Photography at Midcentury」**：将于2027年1月28日开幕，用馆藏影像梳理冷战时期美国科学与摄影的纠缠关系，12月21日由《英国摄影杂志》率先报道。[1854/BJP报道](https://www.1854.photography/2026/12/fallout-icp)
+
+### Project One 灵感
+1. **Steve Bishop个展「建物をめぐる3つのフィルム」十和田市现代美术馆（12月5日开幕）**：新作《Stolen From The People》世界首映，记录英国南部二战期间因军事征用被强制清空、至今仍荒废的村落——「缺席者的痕迹」不只来自产业撤退，也可能来自国家暴力的强制清空，为 Project One 的"美国铁锈带"提供了另一种制度性废墟成因的跨地理对照。[十和田美术馆官网](https://towadaartcenter.com/exhibitions/steve_bishop/)
+2. **Francis Alÿs与Yarema Malashchuk、Roman Khimei联展「We Sleep Among the Ruins, We Will Awaken in the Snow」Galerie Nordenhake墨西哥城（12月4日–2027年1月16日）**：以绘画、素描与影像呈现战时乌克兰的日常生活与战后想象，标题本身即是"在废墟中入眠、于雪中醒来"的时间悬置意象——直接呼应 canvas 中"废墟不是终点而是被迫延续的生活状态"，也可与 Ristelhueber 的贝鲁特系列形成跨地理对读。[Nordenhake展览页](https://nordenhake.com/exhibitions/nhmx/2026/we-sleep-among-the-ruins-we-will-awaken-in-the-snow)
+3. **ICP「Fallout」展题中的"尘埃"意象**：fallout 本义指核爆后的放射性尘埃，这个词被用来命名一场关于冷战科学与摄影关系的展览，提示 Project One 中的"尘埃"除了 Campany 式被压抑的日常之物，还可以追溯到冷战科学遗产这一更宏大、更具毒性的历史尘埃谱系——contamination 从一开始就是科学叙事与影像生产共谋的产物。[1854/BJP报道](https://www.1854.photography/2026/12/fallout-icp)
+
 ## 2026-12-23
 
 ### 艺术圈新闻
