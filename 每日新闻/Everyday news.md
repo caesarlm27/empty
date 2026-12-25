@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2026-12-25
+
+### 艺术圈新闻
+1. **世界新闻摄影比赛（World Press Photo）2027年赛季12月1日起开放投稿，截止至2027年1月13日**：本届新增"自然"与"体育"两项专题奖，评委将从入围单幅与专题作品中各评选三项获奖，颁奖与旗舰展定于2027年4月23日在阿姆斯特丹举行。[Opportunity Desk报道](https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027/)
+2. **摄影师Lee-Ann Olwage个展「The Right to Dream」12月11日于马萨诸塞州Griffin摄影博物馆开幕，展至2027年1月10日**：这位南非摄影师的作品聚焦马达加斯加跨性别社群的日常生活与梦境。[All About Photo介绍](https://www.all-about-photo.com/photography-exhibition/4689/lee-ann-olwage-the-right-to-dream)
+3. **底特律当代艺术博物馆（MOCAD）20周年大展「20 Years of MOCAD: A Practice of Multiplicity」持续展出，集结逾80位艺术家（含40位底特律本地艺术家）**：展览分四个章节回顾机构二十年历史，其中"Detroit as Material"单元聚焦艺术家如何介入这座城市的基础设施、文化与历史肌理。[Axios报道](https://www.axios.com/local/detroit/2026/11/09/mocad-20th-anniversary-art-exhibition)
+4. **导演Yorgos Lanthimos首场摄影个展「Yorgos Lanthimos: Photographs」确认将于2027年2月12日至6月6日在阿姆斯特丹Foam摄影博物馆举行**：由MACK出版人Michael Mack客座策展，集结近180件作品。[Hypebeast报道](https://hypebeast.com/2026/11/yorgos-lanthimos-photographs-foam-amsterdam-museum-exhibition-info)
+5. **《纽约时报》12月18日撤回此前对自由摄影师的Photoshop 2027禁令，改为"允许使用但须关闭生成式AI功能"**：11月该报曾因担忧隐藏的生成式AI元数据让照片被误判为"AI生成"而要求签约摄影师避免使用新版Photoshop/Lightroom，Adobe随后新增"关闭生成式AI功能"选项后，该报恢复放行。[PetaPixel报道](https://petapixel.com/2026/12/21/the-new-york-times-lifts-its-photoshop-ban/)
+
+### Project One 灵感
+1. **Gary市议会12月1日表决通过与美国钢铁公司（U.S. Steel）30亿美元Gary Works现代化投资配套的税收协议：免除9900万美元旧债，承诺未来25年带来2.47亿美元财产税收入，但协议文本并未写入强制本地雇佣的条款** - 有居民直指这是一份"只让U.S. Steel单方获益的种植园式协议"，经济学者则称其实质是"让U.S. Steel留在Gary的一次五折减税"。与Project One的接口：直接呼应canvas"没有未被污染的过去可以回去"——Gary Works的"复活"叙事从来不是单纯的技术或美学事件，而是一场持续进行、数字可查的利益分配谈判；若Gary系列配有文字阐述，这类具体到美元与反对声音的档案，能为"记录与重构之间的张力"提供比视觉隐喻更锋利的注脚。[ScrapMonster报道](https://www.scrapmonster.com/news/steel/garys-proposed-u.s.-steel-deal-offers-millions-but-raises-concerns-2026-12-2/100612)
+2. **科罗拉多州普韦布洛（Pueblo）Rocky Mountain Steel Mills 12月15日宣布将于2027年3月关闭无缝钢管生产线，受影响工人转岗至同一厂区内新投产的10亿美元轧钢生产线** - 同一家公司、同一片厂区，一条生产线的"废止"恰好与另一条生产线的"新生"同时发生，拒绝被简化为单向衰败的叙事。与Project One的接口：为Gary Works提供了另一种铁锈带参照系——废墟不必是整座工厂的终局，也可以是厂区内部持续发生的、被选择性执行的生/死切割，呼应Tereza Zelenkova"死亡带来新生"的循环观与Anna Tsing contamination理论中"没有纯粹的延续或终结"的命题。[ScrapMonster报道](https://www.scrapmonster.com/news/steel/rocky-mountain-steel-mills-to-close-pueblo-seamless-mill-in-2027-2026-12-15/100707)
+
 ## 2026-12-24
 
 ### 艺术圈新闻
