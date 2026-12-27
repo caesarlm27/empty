@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-27
+
+### 艺术圈新闻
+1. **英国艺术家Simeon Barclay凭借作品《The Ruin》获得2026年特纳奖**：12月10日歌手Skin在米德尔斯堡MIMA美术馆揭晓得主，这件探讨英国身份、阶级、男性气质与种族议题的口语诗影像装置为Barclay赢得2.5万英镑奖金；其余三位入围者Kira Freije、Marguerite Humeau、Tanoa Sasraku各获1万英镑。[Tate官方公告](https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026)
+2. **弗兰克·盖里设计的阿布扎比古根海姆美术馆12月11日正式对公众开放**：历时近二十年建造，28个展厅的开幕展览包括韩国艺术家李昢在西亚地区的首次美术馆级个展「Bells from the Deep」，以及汇集22位艺术家、聚焦红树林生态的群展「al-qurm」。[designboom报道](https://www.designboom.com/architecture/frank-gehry-guggenheim-abu-dhabi-saadiyat-island-december-2026/)
+3. **豪瑟沃斯圣莫里茨空间12月12日开幕马克斯·恩斯特个展「Deep Time」**：由策展人Pamela Kort策划，以恩斯特1935年与贾科梅蒂同游瑞士恩加丁地区、从冰川雕琢岩石的痕迹中获得的启发为线索，展至2027年3月27日。[Ocula展览页](https://ocula.com/art-galleries/hauser-wirth/exhibitions/max-ernst-deep-time/)
+4. **新加坡国家美术馆12月11日开幕「Pop after Pop: Art around Us」**：这是该馆与古根海姆基金会首次合作，汇集逾200件波普艺术作品、逾100位主要来自东南亚与美国的艺术家，是东南亚规模最大的同类群展，展至2027年4月4日。[littlebigreddot报道](https://littlebigreddot.com/pop-after-pop-art-around-us-national-gallery-singapore-11-december-2026/)
+5. **Cleveland-Cliffs旗下印第安纳州Burns Harbor厂区C号高炉12月18日因铁水泄漏紧急停产**：工人紧急撤离，事故原因与维修方案仍在评估中；公司12月21日表示该厂整体钢铁生产与发运未受影响。[SteelOrbis报道](https://www.steelorbis.com/steel-news/latest-news/cleveland-cliffs-blast-furnace-c-at-burns-harbor-remains-offline-after-molten-iron-leak-1499572.htm)
+
+### Project One 灵感
+1. **Simeon Barclay《The Ruin》：废墟可以是一件口语诗影像装置，而非实体建筑残骸** - Barclay用这件获得特纳奖的作品，把"废墟"从具体的建筑遗址抽象为一种关于英国身份、阶级与男性气质持续崩解/重构的状态隐喻。与Project One的接口：呼应canvas"记录与重构之间的张力"节点——Gary Works系列若辅以文字或声音素材，或可借鉴这种做法，让"废墟"同时指向物理空间与被拍摄者/拍摄者自身身份的持续瓦解过程，而不仅停留在建筑外观的记录。[Tate](https://www.tate.org.uk/press/press-releases/simeon-barclay-wins-turner-prize-2026)
+2. **马克斯·恩斯特「Deep Time」：冰川才是真正的雕刻家，人类文明不过是它漫长工作中的一瞬** - 展览以恩斯特1935年在恩加丁冰川前的顿悟为起点——冰川持续数万年雕刻岩石的力量，让人类的创造与文明显得短暂而渺小。与Project One的接口：直接扩展canvas中Anna Tsing"没有未被污染的过去可以回去"的时间尺度——Gary Works的钢铁、炉渣与锈蚀本身也是缓慢地质过程的产物，若把高炉的热力学时间、钢材氧化的化学时间并入项目的时间框架，"废墟"便不再只是产业史的终局，而是嵌套在更漫长的物质时间之中的一个切片。[Ocula](https://ocula.com/art-galleries/hauser-wirth/exhibitions/max-ernst-deep-time/)
+3. **Burns Harbor高炉铁水泄漏：铁锈带的"废墟"也可能是仍在运转、随时会喷涌出危险的现场，而非已经静止的遗迹** - 这起事故发生在一座仍在正常生产的厂区内，与此前Gary Works系列调研积累的"投资/复产/关闭"叙事形成对照——提示"废墟"同时包含一种正在运作中的危险性与不确定性，而非只是撤退后留下的安静躯壳。与Project One的接口：呼应canvas"为什么偏偏是废墟"与Tereza Zelenkova"腐朽既带来生命，也带来毁灭"的循环观——若Gary Works的调研范围延伸至附近仍在运营的Burns Harbor厂区，或可捕捉"活着的、仍会突然喷发事故的钢铁肌体"这一此前系列尚未触及的维度。[SteelOrbis](https://www.steelorbis.com/steel-news/latest-news/cleveland-cliffs-blast-furnace-c-at-burns-harbor-remains-offline-after-molten-iron-leak-1499572.htm)
+
 ## 2026-12-26
 
 ### 艺术圈新闻
