@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-28
+
+### 艺术圈新闻
+1. **纽约古根海姆美术馆12月18日裁员36人（约占本地员工14%），紧随阿布扎比古根海姆开馆一周后**：这是该馆五年内第四轮裁员，受影响岗位涉及文物保护与教育部门；馆方将其归因于纽约本馆长期的财务压力，基金会同时启动十余年来首次全面战略规划。[The Art Newspaper](https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees) · [Hyperallergic](https://hyperallergic.com/guggenheim-museum-in-nyc-lays-off-36-workers/)
+2. **大英博物馆12月21日宣布任命六位新受托人，董事会成员上限扩至25人**：受托人委员会主席乔治·奥斯本就任命发表声明，新任受托人中包括James Quincey。[大英博物馆官方新闻稿](https://www.britishmuseum.org/press-release/british-museum-announces-six-new-trustees)
+3. **美国弗吉尼亚州罗阿诺克市议会12月21日闭门会议后以4比2投票通过拆除华盛顿公园管理员小屋**：这座近两百年历史、与当地黑人社区集体记忆直接相关的建筑，今年4月刚获市议会承诺的15万美元保护拨款，此次表决未列入原定议程，两位即将离任的议员投下任内最后一票。[Cardinal News](https://cardinalnews.org/2026/12/21/washington-park-caretakers-cottage-to-be-torn-down-roanoke-city-council-decides-after-closed-session/) · [WDBJ7](https://www.wdbj7.com/2026/12/22/roanoke-site-tied-black-history-faces-demolition-after-council-vote/)
+4. **希腊拉夫里翁矿业冶金博物馆12月5日正式开馆，入驻1875年法国矿业公司旧机械车间**：展览横跨八个展厅、逾1500平方米，集结约400件文物，梳理当地自古代至今2500年的矿业与冶金史，是"阿提卡三部曲"文化线路的最新节点。[GreekReporter](https://greekreporter.com/2026/12/08/lavrio-mining-museum/) · [en.protothema.gr](https://en.protothema.gr/2026/12/09/lavrio-mining-and-metallurgy-museum-opens-its-doors-to-the-public/)
+5. **埃及卢克索西岸发现保存完整的3500年前第十七王朝地方官提提-内费尔（Teti-Nefer）墓葬**：扎希·哈瓦斯领衔的联合考察队在哈特谢普苏特神庙附近的东阿萨西夫区发现这座未被盗掘的墓葬，内含羽毛纹木乃伊棺、四件卡诺匹克罐与木制家具，文物将移交开罗埃及博物馆展出。[GreekReporter](https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/) · [Archaeology Magazine](https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/)
+
+### Project One 灵感
+1. **罗阿诺克华盛顿公园管理员小屋被拆：一份四月刚签署的保护承诺，在闭门会议后的临时表决中被推翻** - 这座近两百年历史、承载当地黑人社区记忆的建筑，其存废并非经由公开听证决定，而是在议程之外、闭门商议后以一次简单多数投票终结。与Project One的接口：直接呼应canvas"为什么偏偏是废墟"节点——废墟往往不是被动遗忘的结果，而是一连串具体、可追溯的行政决策的产物；若Gary Works系列涉及厂区拆除/保留的议会记录与听证程序，可参照本案例明确标注"谁在何时以何种程序决定了这片废墟的命运"，让"记录与重构之间的张力"落在具体制度性时刻上，而非仅停留在建筑外观的记录。[Cardinal News](https://cardinalnews.org/2026/12/21/washington-park-caretakers-cottage-to-be-torn-down-roanoke-city-council-decides-after-closed-session/)
+2. **拉夫里翁矿业博物馆：废弃机械车间被改造为陈列"2500年矿业史"的容器，而非被清空重建** - 博物馆直接利用1875年法国矿业公司遗留的机械车间建筑本身作为展厅，让工业建筑的物质外壳与其承载的矿业史叙事合为一体。与Project One的接口：呼应canvas"记录与重构之间的张力"，也与此前"Kanal-Centre Pompidou"保留雪铁龙车库结构的做法同属一脉——若Gary Works部分厂房未来面临去留讨论，拉夫里翁证明"原地展陈、不清空重建"同样可以把两千余年的时间尺度压缩进一座现存工业建筑，为厂区提供了把"地质时间—古代开采史—现代钢铁史"叠加呈现的具体机构参照。[GreekReporter](https://greekreporter.com/2026/12/08/lavrio-mining-museum/)
+3. **提提-内费尔墓葬："洗漱台"还是"马桶"？同一件木制家具在不同报道中的两种解读，暴露出考古证据本身的构造性** - 多家媒体对墓葬中同一件木制坐具给出截然不同的功能描述，而官方声明尚未说明墓主具体管辖的城市或时代归属。与Project One的接口：这与Taryn Simon对摄影"证据性是被构造的"质疑形成跨媒介呼应——即便是保存完好、未被盗掘的"第一手实物证据"，其意义仍要经由叙述者重新赋予，而非自明；若Gary Works厂区遗留的设备、工具缺乏明确的功能档案，可借鉴这一案例，在作品说明中主动标注"此物功能存在争议/尚未确认"，让"记录与重构之间的张力"延伸到最基本的物证命名层面。[GreekReporter](https://greekreporter.com/2026/12/15/tomb-teti-nefer-rare-egyptian-burial-treasures/)
+
 ## 2026-12-27
 
 ### 艺术圈新闻
