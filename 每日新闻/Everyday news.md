@@ -11,6 +11,20 @@ tags:
 
 ---
 
+## 2026-12-29
+
+### 艺术圈新闻
+1. **第十一届百达摄影奖世界巡展「Storm（风暴）」12月11日于上海Fotografiska开幕，展至2027年2月21日**：由十二位入围摄影师作品组成，官网将"风暴"界定为一种自然现象，也是对环境崩溃、政治动荡、经济不稳定与社会动荡等当代隐性持续力量的隐喻；这是继第十届「Human」展后该奖与Fotografiska上海的又一次合作。[SmartShanghai](https://www.smartshanghai.com/event/prix-pictet-storm-at-fotografiska)
+2. **广州琶洲π艺术馆12月下旬报道披露：建筑直接立于1985年珠江啤酒厂水处理工段旧址之上**：原厂区七座老水池全部原址保留，因地面空间不足，新建筑被整体抬升至空中，采用顶层大跨度钢桁架下挂的结构体系承托。[同花顺新闻](https://news.10jqka.com.cn/20261227/c683305902.shtml)
+3. **克利夫兰美术馆公布2027年度新展「Shadows of Time: Photographs of Ruins and Monuments」，定于2027年8月至2028年1月展出**：展览以摄影梳理人类对废墟与纪念碑的历史凝视。[stupiddope报道](https://stupiddope.com/2026/12/shadows-of-time-photographs-ruins-monuments-cleveland-2027/)
+4. **《史密森尼》杂志发布「2026年度十大摄影书单」**：入选作品包括《Sun City》《Reverence》《Bodega Cats of New York》等，编辑称本年度选目聚焦韧性、身份、失落，以及人类同自然世界之间复杂的关系。[Smithsonian Magazine](https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/)
+5. **Digital Camera World评选出2026年度十大个人最爱摄影书**：其中包括Alex Webb由Aperture出版的新作《Walking Blues》，编辑称这份书单浓缩了摄影两百年历史中最动人的部分。[Digital Camera World](https://www.digitalcameraworld.com/photography/books/these-are-my-10-favorite-photography-books-of-2026-and-they-represent-everything-great-about-2-centuries-of-its-existence)
+
+### Project One 灵感
+1. **「Storm」的隐喻策展逻辑：把环境崩溃、经济衰退与社会动荡并置处理为同一种"难以察觉却持续作用的力量"** - 展览不以单一灾难事件为题，而是用一个自然现象的名字统摄多重危机叙事。与Project One的接口：直接呼应Anna Tsing的contamination理论与canvas中"没有未被污染的过去可以回去"——Gary Works的厂区衰退同样可以不被处理为孤立的产业事件，而置于一种更弥漫、更难被单独指认的"风暴"状态之中。[SmartShanghai](https://www.smartshanghai.com/event/prix-pictet-storm-at-fotografiska)
+2. **琶洲π艺术馆：把旧水池"原样保留"而非清空，再把新建筑整体抬离地面** - 建筑师没有选择拆除工业构筑物来腾出空间，而是让新结构悬浮于旧物之上，新与旧在物理层面保持垂直分层、互不覆盖。与Project One的接口：为canvas"记录与重构之间的张力"提供一种具体的空间操作范式——若Gary Works的部分厂房未来涉及改造利用，"悬浮于旧物之上"或许比"推倒重来"更能保留废墟本身的物质连续性，这与此前Kanal-Centre Pompidou的保留逻辑同属一脉。[同花顺新闻](https://news.10jqka.com.cn/20261227/c683305902.shtml)
+3. **「Shadows of Time」：用两百年摄影史重新凝视"废墟与纪念碑"这一组古老母题** - 展览没有局限于某一地域或某一时期的废墟，而是把摄影术发明以来人类反复回望废墟、以影像赋予其纪念碑地位的历史本身作为主题。与Project One的接口：呼应Taryn Simon与巴特"证据性"的张力——Gary Works系列或可借鉴这种纵深视野，把铁锈带的厂区放入"摄影如何持续把废墟转化为纪念碑"这一更长的媒介史谱系中定位，而非仅停留在当下这一次拍摄行为。[stupiddope报道](https://stupiddope.com/2026/12/shadows-of-time-photographs-ruins-monuments-cleveland-2027/)
+
 ## 2026-12-28
 
 ### 艺术圈新闻
