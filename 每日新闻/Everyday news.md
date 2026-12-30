@@ -11,6 +11,22 @@ tags:
 
 ---
 
+## 2026-12-30
+
+### 艺术圈新闻
+1. **纽约州奥尔巴尼11层"中央仓库"拆除工程12月18日正式启动，石棉清运逾4600吨**：州长霍楚12月17日到场见证这座毗邻美铁铁路线的废弃仓库拆除启动；因紧邻轨道无法使用拆除球或爆破，施工方改用机械臂式"咀嚼机"逐层啃噬拆解，预计工程持续至2027年底；这座仓库自1990年代起废弃，此后长期是涂鸦艺术家与城市探险者的地标性现场。[Fingerlakes1报道](https://www.fingerlakes1.com/2026/12/18/crews-begin-tearing-down-albanys-11-story-central-warehouse/)
+2. **湖南涟源钢铁（LY Steel）将原硅钢产线改造为钛卷轧制线**：《中国日报》12月24日报道，这家湖南娄底钢厂在钢铁产能过剩背景下，直接利用原有硅钢生产设备转产钛材料卷材，是传统钢厂寻求材料升级、延续产线生命的最新案例。[China Daily报道](https://global.chinadaily.com.cn/a/202612/24/WS6b2c6e60e4b03ebf851a41a7.html)
+3. **佛蒙特州斯普林菲尔德一座历史铸造厂部分拆除，为健身中心扩建清理石棉与多氯联苯污染**：WCAX12月3日报道，拆除工程旨在清除建筑内残留的PCB与石棉，为Edgar May健康与休闲中心腾出扩建空间；厂房主体外壳大部分将被保留，未来改造为室内运动场地，整体修复预计耗时三至五年。[WCAX报道](https://www.wcax.com/2026/12/03/springfield-foundry-demolition-makes-way-recreation-expansion/)
+4. **史密森尼学会任命国家航空航天博物馆馆长Christopher Browne为代理秘书长**：首席大法官、史密森尼理事会主席罗伯茨12月17日宣布这一任命，接替即将退休的Lonnie Bunch三世，Browne将于2027年1月14日正式履新；董事会同时启动面向该机构第15任秘书长的全国性遴选。[The Art Newspaper报道](https://www.theartnewspaper.com/2026/12/17/smithsonian-interim-secretary-christopher-browne-national-air-space-museum)
+5. **纽约鲁宾喜马拉雅艺术博物馆原切尔西馆舍挂牌出售，"无墙博物馆"转型持续推进**：地产顾问JLL受托对外推广西17街140-154号这栋博物馆原址建筑；该馆已于2024年10月闭馆、转为依托巡展与藏品外借运作的全球化模式，出售所得将用于支持后续项目。[NY YIMBY报道](https://newyorkyimby.com/2026/12/rubin-museum-to-sell-property-at-140-154-west-17th-street-in-chelsea-manhattan.html)
+
+### Project One 灵感
+1. **奥尔巴尼"中央仓库"的"咀嚼机"拆除法：精确啃噬取代爆破，石棉是拆除之前必须先清除的隐藏地层** - 因紧邻美铁轨道，这座仓库不能用传统爆破或拆除球处理，只能依靠机械臂逐层"咀嚼"；而在正式拆除前，施工方已先行清运逾4600吨含石棉建材——废墟的消失本身要先经过一轮对其毒性物质的清点与剥离。与Project One的接口：呼应canvas中Anna Tsing的contamination节点——Gary Works的拆除或改造同样必然先经过一轮污染物清点，这道"看不见的工序"本身即是废墟叙事里被忽略的一层；Gary系列或可尝试记录/标注厂区中那些"尚未被允许拆除，因为污染物还未被清点完毕"的区域，让contamination的制度性拖延成为画面之外的注脚。[Fingerlakes1](https://www.fingerlakes1.com/2026/12/18/crews-begin-tearing-down-albanys-11-story-central-warehouse/)
+2. **涟源钢铁"硅钢改钛"：同一条产线换一种金属，就能让一座钢厂在产能过剩年代继续运转** - 这家中国钢厂没有新建产线，而是直接把原本轧制硅钢的设备改造用于钛材料——工厂的物理骨架不变，只是流经它的金属种类发生了置换。这与Gary Works近期持续的"真空脱气装置""锡薄板厂重启"等资本动作同属一个逻辑：废墟化从不是单向的，资本会不断在同一副骨架里寻找让它继续"活下去"的新配方。与Project One的接口：可以把Gary Works历次设备改造、产线置换的时间节点整理成一份"物质置换年表"，让"这座厂区曾经轧过什么金属"成为一种可读的地层记录，直接呼应canvas"没有未被污染的过去可以回去"——同一具身体，始终在被重新定义用途。[China Daily](https://global.chinadaily.com.cn/a/202612/24/WS6b2c6e60e4b03ebf851a41a7.html)
+3. **斯普林菲尔德铸造厂："大部分外壳将被保留"——清除毒性之后，建筑的骨架继续承载全新的身体活动** - 这座铸造厂在清除PCB与石棉污染后，并未被整体拆除，而是保留主体外壳，改造为室内运动场地——工业建筑的"净化"与"功能转换"被压缩进同一轮工程。与Project One的接口：这与此前多次讨论的Kanal-Centre Pompidou"原壁保留、功能置换"逻辑构成又一组新鲜的现实对照——如果Gary Works部分厂房未来涉及环境修复，"清除污染后保留骨架、植入全新功能"同样是一种具体可参照的路径，提示Gary系列在记录污染现场时，也可以同时追问这具骨架"净化之后还能被用来做什么"。[WCAX](https://www.wcax.com/2026/12/03/springfield-foundry-demolition-makes-way-recreation-expansion/)
+
+---
+
 ## 2026-12-29
 
 ### 艺术圈新闻
