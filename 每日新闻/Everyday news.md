@@ -11,6 +11,22 @@ tags:
 
 ---
 
+## 2026-12-31
+
+### 艺术圈新闻
+1. **《The Art Newspaper》12月29日发布「2027年度必看展览」榜单** - 盘点全球明年重磅大展，涵盖伦勃朗、卡拉瓦乔与弗里达·卡罗等个展预告。[原文链接](https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo)
+2. **《The Art Newspaper》12月28日发布「2027年度最受期待博物馆开幕」榜单** - 梳理全球范围内即将落成或改扩建的新馆项目，涉及多地博物馆的空间转型。[原文链接](https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027)
+3. **英国艺术家Mark Leckey将代表英国参展2028年第62届威尼斯双年展** - 12月9日由英国文化协会在伦敦ICA公布，是继法国（Clément Cogitore）、加拿大（Brian Jungen）之后又一国家馆人选确认。[原文链接](https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale)
+4. **佛罗伦萨上诉法院维持对Netflix的判决，《6号地下》片中调侃大卫像被罚42万欧元** - 法院驳回"讽刺"抗辩，认定未经授权复制大卫像（不论采用何种技术）均属违法，Netflix已将该片从意大利区下架。[原文链接](https://artincontext.org/netflix-michelangelo-david-court-ruling/)
+5. **西班牙《eldiario.es》盘点2026年度十大艺术修复项目，梵蒂冈西斯廷教堂及米开朗基罗祭坛画修复居首** - 年终回顾全年重要的文物修复与"重新发现"工程。[原文链接](https://www.eldiario.es/spin/vaticano-edificios-institucionales-diez-restauraciones-arte-destacadas-ano-2026-pm_1_13764182.amp.html)
+
+### Project One 灵感
+1. **Marc Wilson摄影书《The Edge of Ruin》聚焦英国后工业地景** - 拍摄废弃铁轨、矿渣堆、采石场与供水设施，延续其"地形测量"式的废墟踏查方法；可作为"美国铁锈带"之外的英国对照案例，比较不同国家工业衰败的视觉修辞。[相关链接](https://www.onlandscape.co.uk/2025/07/marc-wilson-the-edge-of-ruin/)
+2. **Victoria Sambunaris个展「Transforming the American Landscape」于美国蒙特克莱尔艺术博物馆展出** - 用大画幅相机记录被工业、基础设施与人类诉求改变的美国土地，与Project One"记录与重构"之间的张力高度呼应，也呼应canvas中"为什么偏偏是废墟"的提问。[相关链接](https://www.montclairartmuseum.org/exhibition/victoria-sambunaris-transforming-american-landscape)
+3. **摄影师25年夜间踏查北美废弃城市空间的项目集结成书《Alleys & Ruins》** - 以"黑夜中走入被忽视的城市角落"为方法论，首次完整呈现系列全貌；长时段的持续踏查方式，可以作为Project One"记录与重构"节奏感的参照。[相关链接](https://www.booooooom.com/submissions/alleys-ruins)
+
+---
+
 ## 2026-12-30
 
 ### 艺术圈新闻
