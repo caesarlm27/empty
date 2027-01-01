@@ -11,6 +11,19 @@ tags:
 
 ---
 
+## 2027-01-01
+
+### 艺术圈新闻
+1. **法国尼斯现当代艺术博物馆（MAMAC）12月22日重新开放** - 历经近三年闭馆、翻修工程备受争议，此次仅阶段性开放六个展厅（屋顶露台与三楼仍关闭），以主题章节而非年代线索重新编排馆藏。[原文链接](https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment)
+2. **Hyperallergic 12月29日发布年度回顾《纽约艺术这一年》** - 以"劳资纠纷、机构合并与关闭、抗议与项目削减"为关键词梳理过去一年纽约艺术生态的动荡面。[原文链接](https://hyperallergic.com/a-year-of-new-york-art/)
+3. **多伦多安大略美术馆（AGO）11月9日公布新馆开放日期：2027年9月25日** - 五层楼的"Dani Reiss现当代美术馆"由Selldorf Architects设计，建成后将使AGO展示空间扩大三成，收录近400件原住民、加拿大及国际艺术家作品。[原文链接](https://www.theartnewspaper.com/2026/11/09/art-gallery-ontario-toronto-reiss-modern-contemporary-wing-opening-2027)
+
+### Project One 灵感
+1. **美国印第安纳州加里市"创世纪会展中心"（Genesis Convention Center）11月2日启动拆除** - 这座建于1980年代、由芝加哥建筑师Wendell Campbell设计的会展中心，曾被寄望为"加里复兴"的象征，如今却在规划性城市更新中率先被拆除；与Project One canvas中Gary Works所在同一座城市，提供"被主动清除的废墟"对照"被动衰败的废墟"的案例——城市更新与废墟生产在同一片地理上持续同时发生。[相关链接](https://chicago.suntimes.com/architecture-design/2026/11/02/demolition-gary-genesis-convention-center)
+2. **美国堪萨斯城纳尔逊-阿特金斯艺术博物馆举办「American Prospects and Landscape Photography, 1839 to Today」** - 以Joel Sternfeld经典系列《American Prospects》为核心，串联Carleton Watkins、Ansel Adams、Walker Evans、Robert Frank等两百年风景摄影谱系，梳理"记录被人工改造的美国土地"这一传统；为Project One提供一份跨越两个世纪的方法论参照系。[相关链接](https://www.visitkc.com/events/american-prospects-and-landscape-photography-1839-to-today/)
+
+---
+
 ## 2026-12-31
 
 ### 艺术圈新闻
