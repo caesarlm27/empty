@@ -11,6 +11,22 @@ tags:
 
 ---
 
+## 2027-01-02
+
+### 艺术圈新闻
+1. **Frieze Los Angeles 11月24日公布2027年届102家参展画廊名单** - 22家画廊首次参展，38家在洛杉矶本地设有空间；报道指阵容受当地艺术市场压力影响，较往年更趋谨慎。[原文链接](https://theartnewspaper.com/2026/11/24/frieze-los-angeles-reveals-102-exhibitors-for-2027-edition)
+2. **Alex Da Corte将Marisol经典装置《The Party》改编为三幕歌剧式影像作品，12月9日在布法罗AKG美术馆首映** - 原作是Marisol 1965-66年以15尊木雕人像搭建的"鸡尾酒会"场景，新作由AKG与费城艺术博物馆联合收藏。[原文链接](https://www.theartnewspaper.com/2026/12/21/alex-da-corte-marisol-the-party-opera-film-exhibition)
+3. **蓬皮杜中心新馆"蓬皮杜中心弗朗西利安"（Massy）定于2027年春季正式开放** - 本馆因大修将持续闭馆至2030年，这座聚焦典藏保存与修复的郊区新馆将承接部分馆藏展示功能。[原文链接](https://www.theartnewspaper.com/2026/10/23/what-to-expect-from-centre-pompidous-vast-new-conservation-focused-site-in-the-parisian-suburbs)
+4. **纽约国际摄影中心（ICP）Laia Abril个展「On Rape and Institutional Failure」将于1月11日闭幕** - 展览是其长期项目《厌女史》第二章，通过档案物件与影像梳理针对女性的系统性暴力。[原文链接](https://www.icp.org/index.php/node/130207)
+5. **摄影师Robert Polidori新摄影集《Unknown Prophecies》由Steidl出版，聚焦那不勒斯被遗弃的教堂** - 他镜头下的废弃教堂不重建昔日辉煌，而是细看时间留下的痕迹本身。[原文链接](https://www.all-about-photo.com/photography-book/3303/robert-polidori-unknown-prophecies)
+
+### Project One 灵感
+1. **密尔沃基美术馆「Beneath the Surface: Mining and American Photography」展至2027年1月18日** - 国家美术馆策划，首次系统梳理180年美国矿业与摄影的关系，从19世纪的宣传照到当代批判性影像；为Project One的"美国铁锈带"提供了一个更早、更深的资源开采史纵深参照。[相关链接](https://mam.org/exhibitions/beneath-the-surface/)
+2. **Jeff Brouws个展「Archives of Smoke and Concrete」于纽约Robert Mann画廊展出（10月29日-12月12日）** - 拍摄美国铁路工业留下的建筑残骸，延续其对后工业城市衰败的长期踏查；与canvas中"美国铁锈带"节点直接对应，提供了"铁路"这一不同于钢铁厂的废墟线索。[相关链接](https://www.all-about-photo.com/photography-exhibition/4529/jeff-brouws-archives-of-smoke-and-concrete)
+3. **摄影师Inbal Abergil摄影集《The Presence of Absence》：拍摄未能归家的阵亡士兵留下的遗物与通知官的肖像** - 用静物与肖像构建"不在场之人"的证据链，没有死者本人的影像，却处处是他者缺席的证词；与canvas中"缺席者的痕迹"节点高度呼应，也呼应Sophie Ristelhueber"关于人的证据，但没有人的在场"。[相关链接](https://www.kehrerverlag.com/en/Inbal-Abergil/978-3-96900-196-7)
+
+---
+
 ## 2027-01-01
 
 ### 艺术圈新闻
